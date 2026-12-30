@@ -27,6 +27,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/hiring_slogan.svg" alt="A CV tells us where you have worked. A solved project shows us how you think. So we have put our hiring projects on GitHub, open to everyone." width="100%">
+</p>
+
+<p align="center">
   <img src="assets/stats_animated.svg" alt="200 projects, 8 project groups, 100 build projects, 100 research projects, 5 to solve, 4 steps to apply" width="100%">
 </p>
 

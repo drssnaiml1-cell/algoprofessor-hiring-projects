@@ -2,7 +2,9 @@
 
 # 💼 Now hiring: Hyderabad office
 
-**AlgoProfessor AI R&D Solutions is hiring for 13 positions.**
+**A CV tells us where you have worked. A solved project shows us how you think.**
+
+AlgoProfessor AI R&D Solutions is hiring for 13 positions.
 
 [🏠 Home](README.md) &nbsp;·&nbsp; [📝 How to apply](APPLY.md) &nbsp;·&nbsp; [🌐 www.algoprofessor.com](https://www.algoprofessor.com)
 
