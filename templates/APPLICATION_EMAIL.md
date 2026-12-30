@@ -1,7 +1,6 @@
 # Application email
 
-**To:** ceo@algoprofessor.com<br>
-**Subject:** Role Name | Your Name | Years of Experience
+**To:** ceo@algoprofessor.com
 
 ```text
 Dear AlgoProfessor team,

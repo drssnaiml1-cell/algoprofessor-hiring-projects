@@ -120,10 +120,9 @@
 
 Send your resume to [ceo@algoprofessor.com](mailto:ceo@algoprofessor.com).
 
-**Subject:** `Role Name | Your Name | Years of Experience`
-
 Include:
 
+- [ ] The role you want
 - [ ] Your 5 solved projects, with project numbers and GitHub links
 - [ ] Your Claude certificate or digital badge link
 - [ ] Your GitHub or portfolio link
