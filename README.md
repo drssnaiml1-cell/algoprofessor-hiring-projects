@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hiring_slogan.svg" alt="How we hire: A CV is only data. A solved project is intelligence. 200 open AI challenges on GitHub. Build. Benchmark. Deploy. Then join us." width="100%">
+  <img src="assets/how_we_hire.svg" alt="How we hire: A CV is only data. A solved project is intelligence. 200 open AI challenges on GitHub. Build. Benchmark. Deploy. Then join us." width="100%">
 </p>
 
 <p align="center">
