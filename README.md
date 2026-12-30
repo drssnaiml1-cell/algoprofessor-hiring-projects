@@ -21,7 +21,7 @@
   <a href="#-projects-by-role"><img src="https://img.shields.io/badge/%F0%9F%A7%AA_Projects-2BB673?style=flat-square" alt="Projects"></a>
   <a href="#-two-types-of-project"><img src="https://img.shields.io/badge/%F0%9F%94%AC_Project_types-C9A227?style=flat-square" alt="Project types"></a>
   <a href="#-what-to-submit"><img src="https://img.shields.io/badge/%F0%9F%93%A6_What_to_submit-E2655A?style=flat-square" alt="What to submit"></a>
-  <a href="#-project-book"><img src="https://img.shields.io/badge/%F0%9F%93%98_Project_book-0B1F3A?style=flat-square" alt="Project book"></a>
+  <a href="#-hiring-process-book"><img src="https://img.shields.io/badge/%F0%9F%93%98_Hiring_process_book-0B1F3A?style=flat-square" alt="Hiring process book"></a>
   <a href="#-repository-structure"><img src="https://img.shields.io/badge/%F0%9F%93%81_Structure-2BB673?style=flat-square" alt="Structure"></a>
   <a href="https://www.algoprofessor.com/#careers"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Careers_page-C9A227?style=flat-square" alt="Careers page"></a>
 </p>
@@ -403,11 +403,11 @@ You can mix both types in your 5.
 
 ---
 
-## 📘 Project book
+## 📘 Hiring process book
 
 | | Book | Files |
 |:-:|---|---|
-| <img src="assets/preview-book-cover.png" width="110" alt="Project book cover"> | **AlgoProfessor Hiring Projects**<br>All 200 projects in one A4 book | [PDF](book/AlgoProfessor_Hiring_Projects.pdf) · [LaTeX](book/AlgoProfessor_Hiring_Projects.tex) |
+| <img src="assets/preview-book-cover.png" width="150" alt="AlgoProfessor Hiring Process Book cover"> | **AlgoProfessor Hiring Process Book**<br>How to apply, 13 positions, certificates and all 200 projects | [PDF](book/AlgoProfessor_Hiring_Process_Book.pdf) · [LaTeX](book/AlgoProfessor_Hiring_Process_Book.tex) |
 
 ---
 
@@ -417,7 +417,7 @@ You can mix both types in your 5.
 algoprofessor-hiring-projects/
 ├── projects/      200 project pages, one folder for each role
 ├── templates/     project README and application email
-├── book/          the full project book (PDF and LaTeX)
+├── book/          the hiring process book (PDF and LaTeX)
 ├── assets/        README graphics and logo
 ├── JOBS.md        13 open positions, Hyderabad office
 ├── APPLY.md       how to apply, with a checklist
