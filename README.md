@@ -8,13 +8,14 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Projects-200-0B1F3A?style=for-the-badge" alt="Projects 200">
-  <img src="https://img.shields.io/badge/Roles-8-C9A227?style=for-the-badge" alt="Roles 8">
+  <img src="https://img.shields.io/badge/Now_hiring-5_Architect_roles-C9A227?style=for-the-badge" alt="Now hiring 5 Architect roles">
   <img src="https://img.shields.io/badge/Solve-Any_5-2BB673?style=for-the-badge" alt="Solve Any 5">
   <img src="https://img.shields.io/badge/Apply-ceo%40algoprofessor.com-E2655A?style=for-the-badge" alt="Apply ceo@algoprofessor.com">
   <img src="https://img.shields.io/badge/Office-Hyderabad-0B1F3A?style=for-the-badge" alt="Office Hyderabad">
 </p>
 
 <p align="center">
+  <a href="#-now-hiring-applied-ai-architects"><img src="https://img.shields.io/badge/%F0%9F%92%BC_Now_hiring-E2655A?style=flat-square" alt="Now hiring"></a>
   <a href="#-how-to-apply"><img src="https://img.shields.io/badge/%F0%9F%93%9D_How_to_apply-E2655A?style=flat-square" alt="How to apply"></a>
   <a href="#-roles"><img src="https://img.shields.io/badge/%F0%9F%A7%AD_Roles-0B1F3A?style=flat-square" alt="Roles"></a>
   <a href="#-projects-by-role"><img src="https://img.shields.io/badge/%F0%9F%A7%AA_Projects-2BB673?style=flat-square" alt="Projects"></a>
@@ -22,11 +23,11 @@
   <a href="#-what-to-submit"><img src="https://img.shields.io/badge/%F0%9F%93%A6_What_to_submit-E2655A?style=flat-square" alt="What to submit"></a>
   <a href="#-project-book"><img src="https://img.shields.io/badge/%F0%9F%93%98_Project_book-0B1F3A?style=flat-square" alt="Project book"></a>
   <a href="#-repository-structure"><img src="https://img.shields.io/badge/%F0%9F%93%81_Structure-2BB673?style=flat-square" alt="Structure"></a>
-  <a href="https://www.algoprofessor.com/#careers"><img src="https://img.shields.io/badge/%F0%9F%92%BC_Careers_page-C9A227?style=flat-square" alt="Careers page"></a>
+  <a href="https://www.algoprofessor.com/#careers"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Careers_page-C9A227?style=flat-square" alt="Careers page"></a>
 </p>
 
 <p align="center">
-  <img src="assets/stats_animated.svg" alt="200 projects, 8 roles, 100 build projects, 100 research projects, 5 to solve, 4 steps to apply" width="100%">
+  <img src="assets/stats_animated.svg" alt="200 projects, 8 project groups, 100 build projects, 100 research projects, 5 to solve, 4 steps to apply" width="100%">
 </p>
 
 > **AlgoProfessor AI R&D Solutions · Hyderabad, India**<br>
@@ -46,9 +47,31 @@
 | 1 | **Choose a role and any 5 projects.** Our open roles are on the [careers page](https://www.algoprofessor.com/#careers). Pick projects from any role; we suggest most of them match the one you want. |
 | 2 | **Solve them in an innovative way.** Do not repeat a known solution. Show an idea of your own and test it against a simple baseline. |
 | 3 | **Put your work on GitHub.** Give each project its own repository, with code we can run and results we can repeat. |
-| 4 | **Apply by email.** Write to [ceo@algoprofessor.com](mailto:ceo@algoprofessor.com). Name the role, attach your CV and give the project number and GitHub link for all 5 projects. Say in two or three lines what is new in each one. |
+| 4 | **Apply by email.** Write to [ceo@algoprofessor.com](mailto:ceo@algoprofessor.com). Use the subject **Role Name &#124; Your Name &#124; Years of Experience**. Attach your CV and give the project number and GitHub link for all 5 projects. Say in two or three lines what is new in each one. |
 
 📄 Checklist and templates: **[APPLY.md](APPLY.md)**
+
+---
+
+## 💼 Now hiring: Applied AI Architects
+
+<p align="center">
+  <a href="JOBS.md"><img src="assets/architect_roles.svg" alt="Five Applied AI Architect roles" width="100%"></a>
+</p>
+
+AlgoProfessor AI R&D Solutions, Hyderabad has five Applied AI Architect roles open. The rule is the same: solve any 5 projects first.
+
+| Role | Focus | Suggested projects |
+|---|---|---|
+| 🟢 **Applied AI Architect** | Agents, RAG and evaluation | [AGT‑01](projects/agentic-ai-scientist/AGT-01.md) · [AGT‑02](projects/agentic-ai-scientist/AGT-02.md) · [AGT‑04](projects/agentic-ai-scientist/AGT-04.md) · [AGT‑07](projects/agentic-ai-scientist/AGT-07.md) · [LLM‑06](projects/llm-engineer/LLM-06.md) · [LLM‑14](projects/llm-engineer/LLM-14.md) |
+| 🟩 **Applied AI Architect, Global Customers** | Delivery across regions | [FDE‑07](projects/forward-deployed-engineer-fde/FDE-07.md) · [FDE‑08](projects/forward-deployed-engineer-fde/FDE-08.md) · [AGT‑05](projects/agentic-ai-scientist/AGT-05.md) · [ARC‑03](projects/ai-architect/ARC-03.md) · [ARC‑21](projects/ai-architect/ARC-21.md) · [ARC‑22](projects/ai-architect/ARC-22.md) |
+| 🟨 **Applied AI Architect, Beneficial Deployment** | AI for public good | [AGT‑08](projects/agentic-ai-scientist/AGT-08.md) · [AGT‑12](projects/agentic-ai-scientist/AGT-12.md) · [AGT‑22](projects/agentic-ai-scientist/AGT-22.md) · [FDE‑04](projects/forward-deployed-engineer-fde/FDE-04.md) · [FDE‑09](projects/forward-deployed-engineer-fde/FDE-09.md) · [LLM‑15](projects/llm-engineer/LLM-15.md) |
+| 🟥 **Applied AI Architect, Cybersecurity** | Safe agents and LLMs | [CYB‑01](projects/cyber-security-scientist/CYB-01.md) · [CYB‑05](projects/cyber-security-scientist/CYB-05.md) · [CYB‑13](projects/cyber-security-scientist/CYB-13.md) · [CYB‑17](projects/cyber-security-scientist/CYB-17.md) · [CYB‑18](projects/cyber-security-scientist/CYB-18.md) · [CYB‑20](projects/cyber-security-scientist/CYB-20.md) |
+| 🟢 **Applied AI Architect, Partnerships** | Joint products | [FDE‑10](projects/forward-deployed-engineer-fde/FDE-10.md) · [FDE‑11](projects/forward-deployed-engineer-fde/FDE-11.md) · [AGT‑03](projects/agentic-ai-scientist/AGT-03.md) · [ARC‑02](projects/ai-architect/ARC-02.md) · [ARC‑06](projects/ai-architect/ARC-06.md) · [ARC‑12](projects/ai-architect/ARC-12.md) |
+
+🎓 **Required for all five roles:** Claude Certified Architect – Foundations, issued by Anthropic (Professional level preferred).
+
+📄 Full details and how to apply: **[JOBS.md](JOBS.md)**
 
 ---
 
@@ -393,6 +416,7 @@ algoprofessor-hiring-projects/
 ├── templates/     project README and application email
 ├── book/          the full project book (PDF and LaTeX)
 ├── assets/        README graphics and logo
+├── JOBS.md        five Applied AI Architect roles
 ├── APPLY.md       how to apply, with a checklist
 └── README.md
 ```

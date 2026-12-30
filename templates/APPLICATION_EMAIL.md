@@ -1,7 +1,7 @@
 # Application email
 
-**To:** ceo@algoprofessor.com
-**Subject:** Application for [role] - [your name]
+**To:** ceo@algoprofessor.com<br>
+**Subject:** Role Name | Your Name | Years of Experience
 
 ```text
 Dear AlgoProfessor team,
@@ -21,6 +21,11 @@ AlgoProfessor Hiring Projects:
    What is new: [two or three lines]
 
 My CV is attached.
+
+[Applied AI Architect roles only]
+Claude certificate or badge link: [link]
+Most complex AI system I have built: [half a page on the problem, your
+design decisions and the measured result]
 
 [Name]
 [Phone number]

@@ -1,0 +1,132 @@
+<div align="center">
+
+# 💼 Applied AI Architects
+
+**AlgoProfessor AI R&D Solutions, Hyderabad is hiring. Five roles are open.**
+
+[🏠 Home](README.md) &nbsp;·&nbsp; [📝 How to apply](APPLY.md) &nbsp;·&nbsp; [🌐 www.algoprofessor.com](https://www.algoprofessor.com)
+
+</div>
+
+<p align="center">
+  <img src="assets/architect_roles.svg" alt="Five Applied AI Architect roles" width="100%">
+</p>
+
+> 🎯 **Solve any 5 projects first.** The projects listed under each role are suggestions. You can pick any 5 of the 200.
+
+## 1. Applied AI Architect
+
+- Design multi-agent systems with planning, memory, tools and human approval
+- Build RAG over large, inconsistent document collections
+- Create evaluation suites that catch failures before users do
+- Balance accuracy, latency and cost
+
+**Suggested projects**
+
+| # | Project |
+|:-:|---|
+| [AGT‑01](projects/agentic-ai-scientist/AGT-01.md) | Agent Reliability Harness: Measuring Tool-Calling Failure Modes |
+| [AGT‑02](projects/agentic-ai-scientist/AGT-02.md) | Planner–Executor Separation: Does Splitting the Brain Actually Help? |
+| [AGT‑04](projects/agentic-ai-scientist/AGT-04.md) | Cost-Aware Agent Router Under a Hard Budget |
+| [AGT‑07](projects/agentic-ai-scientist/AGT-07.md) | Grounded Answering with Refusal: Calibrating When Not to Answer |
+| [LLM‑06](projects/llm-engineer/LLM-06.md) | Retrieval Evaluation Before Generation: A Diagnostic Suite |
+| [LLM‑14](projects/llm-engineer/LLM-14.md) | Serving Benchmark: Throughput, Latency and the Cost per Thousand Requests |
+
+## 2. Applied AI Architect, Global Customers
+
+- Turn unclear business goals into a scoped architecture and delivery plan
+- Design multi-region systems that respect GDPR and India's DPDP Act
+- Integrate AI with client ERP, CRM and legacy platforms
+
+**Suggested projects**
+
+| # | Project |
+|:-:|---|
+| [FDE‑07](projects/forward-deployed-engineer-fde/FDE-07.md) | From Vague Request to Measurable Specification |
+| [FDE‑08](projects/forward-deployed-engineer-fde/FDE-08.md) | Deploying Into a System You Do Not Control |
+| [AGT‑05](projects/agentic-ai-scientist/AGT-05.md) | Computer-Use Agent for Legacy Form Filling |
+| [ARC‑03](projects/ai-architect/ARC-03.md) | Change Data Capture Without Downtime |
+| [ARC‑21](projects/ai-architect/ARC-21.md) | Privacy Preserving Analytics on Population Scale Administrative Data with Formal Utility Guarantees |
+| [ARC‑22](projects/ai-architect/ARC-22.md) | Vector Retrieval over Legislative and Regulatory Corpora with Temporal and Jurisdictional Correctness |
+
+## 3. Applied AI Architect, Beneficial Deployment
+
+- Build AI for education, healthcare, agriculture and public services
+- Design for low bandwidth, tight budgets and Indian languages
+- Test for bias and decide where a human must stay in charge
+
+**Suggested projects**
+
+| # | Project |
+|:-:|---|
+| [AGT‑08](projects/agentic-ai-scientist/AGT-08.md) | Voice-First Advisory in the Farmer’s Own Language |
+| [AGT‑12](projects/agentic-ai-scientist/AGT-12.md) | Retrieval Augmented Advisory Generation in Low Resource Languages with Agronomic Verification |
+| [AGT‑22](projects/agentic-ai-scientist/AGT-22.md) | Token Efficient Citizen Service Agents at National Scale under Public Budget and Equity Constraints |
+| [FDE‑04](projects/forward-deployed-engineer-fde/FDE-04.md) | Clinical Note Structuring with Verifiable Extraction |
+| [FDE‑09](projects/forward-deployed-engineer-fde/FDE-09.md) | Human-in-the-Loop Workflow with a Measured Handover |
+| [LLM‑15](projects/llm-engineer/LLM-15.md) | Auditing a Language Model for Social Bias in the Indian Context |
+
+## 4. Applied AI Architect, Cybersecurity
+
+- Threat-model LLM and agent systems from prompt to tool call
+- Defend against prompt injection, data leakage and excess permissions
+- Run authorised red-team tests and automate every finding
+
+**Suggested projects**
+
+| # | Project |
+|:-:|---|
+| [CYB‑01](projects/cyber-security-scientist/CYB-01.md) | Prompt Injection Through the Data Path |
+| [CYB‑05](projects/cyber-security-scientist/CYB-05.md) | Supply Chain Security for Machine Learning Artefacts |
+| [CYB‑13](projects/cyber-security-scientist/CYB-13.md) | Adversarially Robust Retrieval Augmented Generation against Indirect Prompt Injection in Autonomous Agents |
+| [CYB‑17](projects/cyber-security-scientist/CYB-17.md) | Secure and Efficient Vector Database Access Control for Multi Tenant Retrieval Systems |
+| [CYB‑18](projects/cyber-security-scientist/CYB-18.md) | Token Efficient Automated Incident Triage and Reporting for Security Operations Centres |
+| [CYB‑20](projects/cyber-security-scientist/CYB-20.md) | Containment Architectures and Evaluation Protocols for Highly Capable Autonomous Cyber Agents |
+
+## 5. Applied AI Architect, Partnerships
+
+- Architect joint products with technology, university and industry partners
+- Turn research prototypes into maintainable software
+- Build reference solutions that partners can deploy on their own
+
+**Suggested projects**
+
+| # | Project |
+|:-:|---|
+| [FDE‑10](projects/forward-deployed-engineer-fde/FDE-10.md) | Total Cost of Ownership for an AI Feature |
+| [FDE‑11](projects/forward-deployed-engineer-fde/FDE-11.md) | Shipping to Real Users: A Measured Pilot |
+| [AGT‑03](projects/agentic-ai-scientist/AGT-03.md) | Self-Healing Data Pipeline Agent |
+| [ARC‑02](projects/ai-architect/ARC-02.md) | Data Contracts and Automated Quality Gates |
+| [ARC‑06](projects/ai-architect/ARC-06.md) | Reproducibility Audit of Published Results |
+| [ARC‑12](projects/ai-architect/ARC-12.md) | Cross Vendor Interoperability Reasoning through Retrieval over Device Capability Knowledge Graphs |
+
+---
+
+## 🎓 Mandatory certificate for all five roles
+
+**Claude Certified Architect – Foundations**, issued by Anthropic. Professional level preferred.
+
+[See the certificate](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
+
+## ✅ Also required
+
+- Strong Python and software engineering
+- Hands-on LLM, RAG and AI agent projects
+- Cloud, containers and CI/CD
+- Clear design documents and honest evaluation
+- Responsible AI practice
+
+## 📩 How to apply
+
+Send your resume to [ceo@algoprofessor.com](mailto:ceo@algoprofessor.com).
+
+**Subject:** `Role Name | Your Name | Years of Experience`
+
+Include:
+
+- [ ] Your 5 solved projects, with project numbers and GitHub links
+- [ ] Your Claude certificate or digital badge link
+- [ ] Your GitHub or portfolio link
+- [ ] Half a page on the most complex AI system you have built: the problem, your design decisions and the measured result
+
+Use the [application email template](templates/APPLICATION_EMAIL.md).
