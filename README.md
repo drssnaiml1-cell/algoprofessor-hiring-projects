@@ -47,7 +47,7 @@
 | 1 | **Choose a role and any 5 projects.** Our open positions are on the [jobs page](JOBS.md) and the [careers page](https://www.algoprofessor.com/#careers). Pick projects from any role; we suggest most of them match the one you want. |
 | 2 | **Solve them in an innovative way.** Do not repeat a known solution. Show an idea of your own and test it against a simple baseline. |
 | 3 | **Put your work on GitHub.** Give each project its own repository, with code we can run and results we can repeat. |
-| 4 | **Apply by email.** Write to [ceo@algoprofessor.com](mailto:ceo@algoprofessor.com). Name the role, attach your CV and give the project number and GitHub link for all 5 projects. Say in two or three lines what is new in each one. |
+| 4 | **Apply by email.** Write to [ceo@algoprofessor.com](mailto:ceo@algoprofessor.com). Name the role, attach your CV, add your certificate link and give the project number and GitHub link for all 5 projects. Say in two or three lines what is new in each one. |
 
 📄 Checklist and templates: **[APPLY.md](APPLY.md)**
 
@@ -55,22 +55,22 @@
 
 ## 💼 Now hiring: Hyderabad office
 
-AlgoProfessor AI R&D Solutions is hiring for these positions at its **Hyderabad office**. The rule is the same for every position: solve any 5 projects first.
+AlgoProfessor AI R&D Solutions is hiring for these positions at its **Hyderabad office**. Two rules apply to every position: solve any 5 projects first, and hold the certificate listed for your position.
 
 <p align="center">
   <a href="JOBS.md"><img src="assets/open_positions.svg" alt="Now hiring at the Hyderabad office: eight positions" width="100%"></a>
 </p>
 
-| Position | What you will do | Projects |
-|---|---|---|
-| 🧠 [**AI Scientist**](projects/ai-scientist/README.md) | Design and train new deep learning models, from medical imaging to graph ML | [34 projects](projects/ai-scientist/README.md) |
-| 📊 [**Data Scientist**](projects/data-scientist/README.md) | Turn real-world data into models and analytics for FinTech, HealthTech and EdTech products | [37 projects](projects/data-scientist/README.md) |
-| 🤖 [**Agentic AI Scientist**](projects/agentic-ai-scientist/README.md) | Build self-improving, tool-using agents and multi-agent workflows | [23 projects](projects/agentic-ai-scientist/README.md) |
-| 🏗️ [**AI Architect**](projects/ai-architect/README.md) | Architect production AI platforms end to end: data, models, MLOps, cloud and secure delivery | [22 projects](projects/ai-architect/README.md) |
-| 💬 [**LLM Engineer**](projects/llm-engineer/README.md) | Fine-tune and serve frontier and open LLMs, with RAG and GraphRAG pipelines | [24 projects](projects/llm-engineer/README.md) |
-| 🦾 [**Physical AI Scientist**](projects/physical-ai-scientist/README.md) | Bridge perception, control and action in robots and autonomous systems | [24 projects](projects/physical-ai-scientist/README.md) |
-| 🛡️ [**Cyber Security Scientist**](projects/cyber-security-scientist/README.md) | Secure the AI supply chain with privacy-preserving and adversarially robust methods | [23 projects](projects/cyber-security-scientist/README.md) |
-| 🚀 [**Forward Deployed Engineer (FDE)**](projects/forward-deployed-engineer-fde/README.md) | Build and deploy AI systems inside a real organisation | [13 projects](projects/forward-deployed-engineer-fde/README.md) |
+| Position | What you will do | Mandatory certificate | Projects |
+|---|---|---|---|
+| 🧠 [**AI Scientist**](projects/ai-scientist/README.md) | Design and train new deep learning models, from medical imaging to graph ML | 🎓 [Google Cloud Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) | [34 projects](projects/ai-scientist/README.md) |
+| 📊 [**Data Scientist**](projects/data-scientist/README.md) | Turn real-world data into models and analytics for FinTech, HealthTech and EdTech products | 🎓 [NVIDIA-Certified Professional: Accelerated Data Science](https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/) | [37 projects](projects/data-scientist/README.md) |
+| 🤖 [**Agentic AI Scientist**](projects/agentic-ai-scientist/README.md) | Build self-improving, tool-using agents and multi-agent workflows | 🎓 [NVIDIA-Certified Professional: Agentic AI](https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/) | [23 projects](projects/agentic-ai-scientist/README.md) |
+| 🏗️ [**AI Architect**](projects/ai-architect/README.md) | Architect production AI platforms end to end: data, models, MLOps, cloud and secure delivery | 🎓 [AWS Certified Solutions Architect - Professional](https://aws.amazon.com/certification/certified-solutions-architect-professional/) | [22 projects](projects/ai-architect/README.md) |
+| 💬 [**LLM Engineer**](projects/llm-engineer/README.md) | Fine-tune and serve frontier and open LLMs, with RAG and GraphRAG pipelines | 🎓 [NVIDIA-Certified Professional: Generative AI LLMs](https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/) | [24 projects](projects/llm-engineer/README.md) |
+| 🦾 [**Physical AI Scientist**](projects/physical-ai-scientist/README.md) | Bridge perception, control and action in robots and autonomous systems | 🎓 [Google Cloud Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) | [24 projects](projects/physical-ai-scientist/README.md) |
+| 🛡️ [**Cyber Security Scientist**](projects/cyber-security-scientist/README.md) | Secure the AI supply chain with privacy-preserving and adversarially robust methods | 🎓 [CompTIA SecAI+](https://www.comptia.org/en-us/certifications/secai/) | [23 projects](projects/cyber-security-scientist/README.md) |
+| 🚀 [**Forward Deployed Engineer (FDE)**](projects/forward-deployed-engineer-fde/README.md) | Build and deploy AI systems inside a real organisation | 🎓 [AWS Certified Generative AI Developer - Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) | [13 projects](projects/forward-deployed-engineer-fde/README.md) |
 
 ### Applied AI Architects: five roles
 
@@ -395,7 +395,8 @@ You can mix both types in your 5.
 |:-:|---|---|
 | 1 | Five GitHub repositories, one for each project | [Project README](templates/PROJECT_README.md) |
 | 2 | Two or three lines on what is new in each project | [Application email](templates/APPLICATION_EMAIL.md) |
-| 3 | Your CV and the role you want | [Application email](templates/APPLICATION_EMAIL.md) |
+| 3 | Your certificate link | [Certificates by position](JOBS.md#open-positions) |
+| 4 | Your CV and the role you want | [Application email](templates/APPLICATION_EMAIL.md) |
 
 > [!IMPORTANT]
 > Check the licence of every dataset before you use it. Some need registration, and some allow research use only.

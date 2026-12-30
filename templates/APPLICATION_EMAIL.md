@@ -19,10 +19,11 @@ AlgoProfessor Hiring Projects:
 5. [Project number] - [GitHub link]
    What is new: [two or three lines]
 
+Certificate: [name and badge link]
+
 My CV is attached.
 
 [Applied AI Architect roles only]
-Claude certificate or badge link: [link]
 Most complex AI system I have built: [half a page on the problem, your
 design decisions and the measured result]
 

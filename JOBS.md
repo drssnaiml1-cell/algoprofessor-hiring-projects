@@ -8,7 +8,9 @@
 
 </div>
 
-> 🎯 **Solve any 5 projects first.** This applies to every position. You can pick any 5 of the 200.
+> 🎯 **Two rules for every position**
+> 1. Solve any 5 of the 200 projects first.
+> 2. Hold the certificate listed for your position. It must be active when you apply.
 
 ## Open positions
 
@@ -16,16 +18,51 @@
   <img src="assets/open_positions.svg" alt="Now hiring at the Hyderabad office: eight positions" width="100%">
 </p>
 
-| Position | What you will do | Projects |
-|---|---|---|
-| 🧠 [**AI Scientist**](projects/ai-scientist/README.md) | Design and train new deep learning models, from medical imaging to graph ML | [34 projects](projects/ai-scientist/README.md) |
-| 📊 [**Data Scientist**](projects/data-scientist/README.md) | Turn real-world data into models and analytics for FinTech, HealthTech and EdTech products | [37 projects](projects/data-scientist/README.md) |
-| 🤖 [**Agentic AI Scientist**](projects/agentic-ai-scientist/README.md) | Build self-improving, tool-using agents and multi-agent workflows | [23 projects](projects/agentic-ai-scientist/README.md) |
-| 🏗️ [**AI Architect**](projects/ai-architect/README.md) | Architect production AI platforms end to end: data, models, MLOps, cloud and secure delivery | [22 projects](projects/ai-architect/README.md) |
-| 💬 [**LLM Engineer**](projects/llm-engineer/README.md) | Fine-tune and serve frontier and open LLMs, with RAG and GraphRAG pipelines | [24 projects](projects/llm-engineer/README.md) |
-| 🦾 [**Physical AI Scientist**](projects/physical-ai-scientist/README.md) | Bridge perception, control and action in robots and autonomous systems | [24 projects](projects/physical-ai-scientist/README.md) |
-| 🛡️ [**Cyber Security Scientist**](projects/cyber-security-scientist/README.md) | Secure the AI supply chain with privacy-preserving and adversarially robust methods | [23 projects](projects/cyber-security-scientist/README.md) |
-| 🚀 [**Forward Deployed Engineer (FDE)**](projects/forward-deployed-engineer-fde/README.md) | Build and deploy AI systems inside a real organisation | [13 projects](projects/forward-deployed-engineer-fde/README.md) |
+| Position | What you will do | Mandatory certificate | Projects |
+|---|---|---|---|
+| 🧠 [**AI Scientist**](projects/ai-scientist/README.md) | Design and train new deep learning models, from medical imaging to graph ML | 🎓 [Google Cloud Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) | [34 projects](projects/ai-scientist/README.md) |
+| 📊 [**Data Scientist**](projects/data-scientist/README.md) | Turn real-world data into models and analytics for FinTech, HealthTech and EdTech products | 🎓 [NVIDIA-Certified Professional: Accelerated Data Science](https://www.nvidia.com/en-us/learn/certification/accelerated-data-science-professional/) | [37 projects](projects/data-scientist/README.md) |
+| 🤖 [**Agentic AI Scientist**](projects/agentic-ai-scientist/README.md) | Build self-improving, tool-using agents and multi-agent workflows | 🎓 [NVIDIA-Certified Professional: Agentic AI](https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/) | [23 projects](projects/agentic-ai-scientist/README.md) |
+| 🏗️ [**AI Architect**](projects/ai-architect/README.md) | Architect production AI platforms end to end: data, models, MLOps, cloud and secure delivery | 🎓 [AWS Certified Solutions Architect - Professional](https://aws.amazon.com/certification/certified-solutions-architect-professional/) | [22 projects](projects/ai-architect/README.md) |
+| 💬 [**LLM Engineer**](projects/llm-engineer/README.md) | Fine-tune and serve frontier and open LLMs, with RAG and GraphRAG pipelines | 🎓 [NVIDIA-Certified Professional: Generative AI LLMs](https://www.nvidia.com/en-us/learn/certification/generative-ai-llm-professional/) | [24 projects](projects/llm-engineer/README.md) |
+| 🦾 [**Physical AI Scientist**](projects/physical-ai-scientist/README.md) | Bridge perception, control and action in robots and autonomous systems | 🎓 [Google Cloud Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) | [24 projects](projects/physical-ai-scientist/README.md) |
+| 🛡️ [**Cyber Security Scientist**](projects/cyber-security-scientist/README.md) | Secure the AI supply chain with privacy-preserving and adversarially robust methods | 🎓 [CompTIA SecAI+](https://www.comptia.org/en-us/certifications/secai/) | [23 projects](projects/cyber-security-scientist/README.md) |
+| 🚀 [**Forward Deployed Engineer (FDE)**](projects/forward-deployed-engineer-fde/README.md) | Build and deploy AI systems inside a real organisation | 🎓 [AWS Certified Generative AI Developer - Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) | [13 projects](projects/forward-deployed-engineer-fde/README.md) |
+
+---
+
+## Forward Deployed Engineer (FDE)
+
+A Forward Deployed Engineer works directly with customers and takes an AI system from first request to daily use.
+
+**What you will do**
+
+- Turn an unclear customer request into a specification that can be measured
+- Build prototypes on the customer's own data, then take them to production
+- Connect LLMs, RAG and AI agents to the customer's systems, APIs and databases
+- Deploy in the cloud or on the customer's own servers, within their security rules
+- Set up evaluation, monitoring and human review before users depend on the system
+- Train users, track adoption and cost, and bring what you learn back to our product team
+
+**What you need**
+
+- Strong Python, SQL and API development
+- Hands-on LLM, RAG and AI agent projects
+- Docker, cloud deployment and CI/CD
+- Clear communication with technical and non-technical people
+- Ready to work at customer sites when needed
+- 🎓 [AWS Certified Generative AI Developer - Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/)
+
+**Suggested projects**
+
+| # | Project |
+|:-:|---|
+| [FDE‑07](projects/forward-deployed-engineer-fde/FDE-07.md) | From Vague Request to Measurable Specification |
+| [FDE‑08](projects/forward-deployed-engineer-fde/FDE-08.md) | Deploying Into a System You Do Not Control |
+| [FDE‑09](projects/forward-deployed-engineer-fde/FDE-09.md) | Human-in-the-Loop Workflow with a Measured Handover |
+| [FDE‑10](projects/forward-deployed-engineer-fde/FDE-10.md) | Total Cost of Ownership for an AI Feature |
+| [FDE‑11](projects/forward-deployed-engineer-fde/FDE-11.md) | Shipping to Real Users: A Measured Pilot |
+| [FDE‑03](projects/forward-deployed-engineer-fde/FDE-03.md) | Document Intelligence for Indian Handwritten and Mixed-Script Forms |
 
 ---
 
@@ -127,7 +164,7 @@ Five roles are open. The projects listed under each role are suggestions.
 
 **Claude Certified Architect – Foundations**, issued by Anthropic. Professional level preferred.
 
-[See the certificate](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
+[See the certificate](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations). Anthropic offers the exam through its [Claude Partner Network](https://www.claude.com/blog/four-role-based-claude-certifications).
 
 ### ✅ Also required for the Architect roles
 
@@ -147,11 +184,11 @@ Include:
 
 - [ ] The role you want
 - [ ] Your 5 solved projects, with project numbers and GitHub links
+- [ ] Your certificate or digital badge link
 - [ ] Your GitHub or portfolio link
 
 For the five Applied AI Architect roles, also include:
 
-- [ ] Your Claude certificate or digital badge link
 - [ ] Half a page on the most complex AI system you have built: the problem, your design decisions and the measured result
 
 Use the [application email template](templates/APPLICATION_EMAIL.md).

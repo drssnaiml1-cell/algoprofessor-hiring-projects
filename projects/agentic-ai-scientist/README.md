@@ -15,6 +15,8 @@
   <img src="https://img.shields.io/badge/Solve-Any_5-E2655A?style=for-the-badge" alt="Solve Any 5">
 </p>
 
+🎓 **Mandatory certificate:** [NVIDIA-Certified Professional: Agentic AI](https://www.nvidia.com/en-us/learn/certification/agentic-ai-professional/)
+
 ## 🧪 Build projects
 
 Build a working system and measure it.

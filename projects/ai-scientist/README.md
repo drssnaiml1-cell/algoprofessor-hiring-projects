@@ -15,6 +15,8 @@
   <img src="https://img.shields.io/badge/Solve-Any_5-E2655A?style=for-the-badge" alt="Solve Any 5">
 </p>
 
+🎓 **Mandatory certificate:** [Google Cloud Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer)
+
 ## 🧪 Build projects
 
 Build a working system and measure it.
