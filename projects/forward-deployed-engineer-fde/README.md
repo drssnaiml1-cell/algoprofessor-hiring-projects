@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🟥 Forward Deployed Engineer (FDE)
+# 🚀 Forward Deployed Engineer (FDE)
 
 **Systems that work inside a real organisation**
 
-[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open roles](https://www.algoprofessor.com/#careers)
+[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open positions](../../JOBS.md)
 
 </div>
 

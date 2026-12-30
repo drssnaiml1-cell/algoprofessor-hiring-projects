@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🟥 AI Architect
+# 🏗️ AI Architect
 
 **Data platforms, retrieval, MLOps and delivery**
 
-[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open roles](https://www.algoprofessor.com/#careers)
+[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open positions](../../JOBS.md)
 
 </div>
 

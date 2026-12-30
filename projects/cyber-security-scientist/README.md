@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🟨 Cyber Security Scientist
+# 🛡️ Cyber Security Scientist
 
 **Safe models, data, devices and agents**
 
-[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open roles](https://www.algoprofessor.com/#careers)
+[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open positions](../../JOBS.md)
 
 </div>
 

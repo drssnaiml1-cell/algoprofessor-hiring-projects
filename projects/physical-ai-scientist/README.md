@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🟩 Physical AI Scientist
+# 🦾 Physical AI Scientist
 
 **Robotics, edge devices, vehicles and control**
 
-[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open roles](https://www.algoprofessor.com/#careers)
+[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open positions](../../JOBS.md)
 
 </div>
 

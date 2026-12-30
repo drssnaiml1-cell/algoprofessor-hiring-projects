@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🟨 Agentic AI Scientist
+# 🤖 Agentic AI Scientist
 
 **Agents that plan, use tools and stay under control**
 
-[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open roles](https://www.algoprofessor.com/#careers)
+[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open positions](../../JOBS.md)
 
 </div>
 

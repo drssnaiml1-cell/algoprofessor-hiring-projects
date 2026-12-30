@@ -1,20 +1,43 @@
 <div align="center">
 
-# 💼 Applied AI Architects
+# 💼 Now hiring: Hyderabad office
 
-**AlgoProfessor AI R&D Solutions, Hyderabad is hiring. Five roles are open.**
+**AlgoProfessor AI R&D Solutions is hiring for 13 positions.**
 
 [🏠 Home](README.md) &nbsp;·&nbsp; [📝 How to apply](APPLY.md) &nbsp;·&nbsp; [🌐 www.algoprofessor.com](https://www.algoprofessor.com)
 
 </div>
 
+> 🎯 **Solve any 5 projects first.** This applies to every position. You can pick any 5 of the 200.
+
+## Open positions
+
+<p align="center">
+  <img src="assets/open_positions.svg" alt="Now hiring at the Hyderabad office: eight positions" width="100%">
+</p>
+
+| Position | What you will do | Projects |
+|---|---|---|
+| 🧠 [**AI Scientist**](projects/ai-scientist/README.md) | Design and train new deep learning models, from medical imaging to graph ML | [34 projects](projects/ai-scientist/README.md) |
+| 📊 [**Data Scientist**](projects/data-scientist/README.md) | Turn real-world data into models and analytics for FinTech, HealthTech and EdTech products | [37 projects](projects/data-scientist/README.md) |
+| 🤖 [**Agentic AI Scientist**](projects/agentic-ai-scientist/README.md) | Build self-improving, tool-using agents and multi-agent workflows | [23 projects](projects/agentic-ai-scientist/README.md) |
+| 🏗️ [**AI Architect**](projects/ai-architect/README.md) | Architect production AI platforms end to end: data, models, MLOps, cloud and secure delivery | [22 projects](projects/ai-architect/README.md) |
+| 💬 [**LLM Engineer**](projects/llm-engineer/README.md) | Fine-tune and serve frontier and open LLMs, with RAG and GraphRAG pipelines | [24 projects](projects/llm-engineer/README.md) |
+| 🦾 [**Physical AI Scientist**](projects/physical-ai-scientist/README.md) | Bridge perception, control and action in robots and autonomous systems | [24 projects](projects/physical-ai-scientist/README.md) |
+| 🛡️ [**Cyber Security Scientist**](projects/cyber-security-scientist/README.md) | Secure the AI supply chain with privacy-preserving and adversarially robust methods | [23 projects](projects/cyber-security-scientist/README.md) |
+| 🚀 [**Forward Deployed Engineer (FDE)**](projects/forward-deployed-engineer-fde/README.md) | Build and deploy AI systems inside a real organisation | [13 projects](projects/forward-deployed-engineer-fde/README.md) |
+
+---
+
+## Applied AI Architects
+
+Five roles are open. The projects listed under each role are suggestions.
+
 <p align="center">
   <img src="assets/architect_roles.svg" alt="Five Applied AI Architect roles" width="100%">
 </p>
 
-> 🎯 **Solve any 5 projects first.** The projects listed under each role are suggestions. You can pick any 5 of the 200.
-
-## 1. Applied AI Architect
+### 1. Applied AI Architect
 
 - Design multi-agent systems with planning, memory, tools and human approval
 - Build RAG over large, inconsistent document collections
@@ -32,7 +55,7 @@
 | [LLM‑06](projects/llm-engineer/LLM-06.md) | Retrieval Evaluation Before Generation: A Diagnostic Suite |
 | [LLM‑14](projects/llm-engineer/LLM-14.md) | Serving Benchmark: Throughput, Latency and the Cost per Thousand Requests |
 
-## 2. Applied AI Architect, Global Customers
+### 2. Applied AI Architect, Global Customers
 
 - Turn unclear business goals into a scoped architecture and delivery plan
 - Design multi-region systems that respect GDPR and India's DPDP Act
@@ -49,7 +72,7 @@
 | [ARC‑21](projects/ai-architect/ARC-21.md) | Privacy Preserving Analytics on Population Scale Administrative Data with Formal Utility Guarantees |
 | [ARC‑22](projects/ai-architect/ARC-22.md) | Vector Retrieval over Legislative and Regulatory Corpora with Temporal and Jurisdictional Correctness |
 
-## 3. Applied AI Architect, Beneficial Deployment
+### 3. Applied AI Architect, Beneficial Deployment
 
 - Build AI for education, healthcare, agriculture and public services
 - Design for low bandwidth, tight budgets and Indian languages
@@ -66,7 +89,7 @@
 | [FDE‑09](projects/forward-deployed-engineer-fde/FDE-09.md) | Human-in-the-Loop Workflow with a Measured Handover |
 | [LLM‑15](projects/llm-engineer/LLM-15.md) | Auditing a Language Model for Social Bias in the Indian Context |
 
-## 4. Applied AI Architect, Cybersecurity
+### 4. Applied AI Architect, Cybersecurity
 
 - Threat-model LLM and agent systems from prompt to tool call
 - Defend against prompt injection, data leakage and excess permissions
@@ -83,7 +106,7 @@
 | [CYB‑18](projects/cyber-security-scientist/CYB-18.md) | Token Efficient Automated Incident Triage and Reporting for Security Operations Centres |
 | [CYB‑20](projects/cyber-security-scientist/CYB-20.md) | Containment Architectures and Evaluation Protocols for Highly Capable Autonomous Cyber Agents |
 
-## 5. Applied AI Architect, Partnerships
+### 5. Applied AI Architect, Partnerships
 
 - Architect joint products with technology, university and industry partners
 - Turn research prototypes into maintainable software
@@ -100,21 +123,21 @@
 | [ARC‑06](projects/ai-architect/ARC-06.md) | Reproducibility Audit of Published Results |
 | [ARC‑12](projects/ai-architect/ARC-12.md) | Cross Vendor Interoperability Reasoning through Retrieval over Device Capability Knowledge Graphs |
 
----
-
-## 🎓 Mandatory certificate for all five roles
+### 🎓 Mandatory certificate for the five Architect roles
 
 **Claude Certified Architect – Foundations**, issued by Anthropic. Professional level preferred.
 
 [See the certificate](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
 
-## ✅ Also required
+### ✅ Also required for the Architect roles
 
 - Strong Python and software engineering
 - Hands-on LLM, RAG and AI agent projects
 - Cloud, containers and CI/CD
 - Clear design documents and honest evaluation
 - Responsible AI practice
+
+---
 
 ## 📩 How to apply
 
@@ -124,8 +147,11 @@ Include:
 
 - [ ] The role you want
 - [ ] Your 5 solved projects, with project numbers and GitHub links
-- [ ] Your Claude certificate or digital badge link
 - [ ] Your GitHub or portfolio link
+
+For the five Applied AI Architect roles, also include:
+
+- [ ] Your Claude certificate or digital badge link
 - [ ] Half a page on the most complex AI system you have built: the problem, your design decisions and the measured result
 
 Use the [application email template](templates/APPLICATION_EMAIL.md).

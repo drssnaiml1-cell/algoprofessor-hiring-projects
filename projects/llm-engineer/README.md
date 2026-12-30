@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🟢 LLM Engineer
+# 💬 LLM Engineer
 
 **Fine-tuning, retrieval and serving of language models**
 
-[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open roles](https://www.algoprofessor.com/#careers)
+[🏠 Home](../../README.md) &nbsp;·&nbsp; [📝 How to apply](../../APPLY.md) &nbsp;·&nbsp; [💼 Open positions](../../JOBS.md)
 
 </div>
 
