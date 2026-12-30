@@ -21,22 +21,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Prevalence is the trap: a model with 95 per cent sensitivity and 95 per cent specificity generates mostly false positives when the condition affects one person in two hundred, and showing that arithmetic honestly is more valuable than another percentage point of AUC. Calibrate with temperature scaling or isotonic regression on a held-out split and show the before-and-after reliability diagram. Signal quality rejection is a legitimate and necessary output class.
 
 
-### DSC-02: Tokenizer Economics for Indian Languages
-
-**Areas.** NLP, LLM Optimization, Data Science
-
-**Problem.** Measure tokenizer fertility across 12 or more Indian languages for the major open and hosted tokenizers, convert it into cost and effective context length per language, then train your own SentencePiece tokenizer on Indic corpora and quantify the improvement. Show the downstream consequence: how much more content fits in a fixed context window, and how fertility correlates with task accuracy.
-
-**Why it matters.** Indian users pay several times more per sentence than English users for identical service; the tokenizer is the tax.
-
-**Data.** IndicCorp v2 for monolingual text across 22 languages, FLORES-200 for parallel sentences, which lets you compare fertility on identical meaning across languages.
-
-**Tools.** Python, Hugging Face tokenizers, SentencePiece, tiktoken, IndicNLP library for script normalisation, pandas and seaborn.
-
-**Where to start.** FLORES is the right instrument because the sentences are translations of each other, so differences in token count are differences in tokenizer treatment and not in content. Separate script effects from morphology: Hindi and Marathi share a script but differ in agglutination, and Malayalam will be the worst case. Convert everything into rupees per million characters, which turns a linguistics observation into an argument a product manager understands.
-
-
-### DSC-03: Offline RL for Inventory Decisions from Historical Logs
+### DSC-02: Offline RL for Inventory Decisions from Historical Logs
 
 **Areas.** RL, ML, Data Science, FDE
 
@@ -51,7 +36,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Off-policy evaluation is the hard and honest part; use doubly robust and weighted importance sampling estimators and report their confidence intervals, which will be wide, because reporting a wide interval is correct and a point estimate is not. A newsvendor or base-stock optimisation baseline is strong and classical; if your RL policy does not beat it, that is a publishable finding and you should say so plainly. Dataset construction decisions determine the result, so document and ablate them.
 
 
-### DSC-04: Bandits for Live Decisions Under Delayed Feedback
+### DSC-03: Bandits for Live Decisions Under Delayed Feedback
 
 **Areas.** RL, ML, Data Science, FDE
 
@@ -66,7 +51,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Replay evaluation on logged bandit data is subtle and must be done with a correct estimator; read the rejection-sampling replay method before writing code or your numbers will be optimistic and wrong. Delay changes the ranking of algorithms, and finding the delay at which Thompson sampling loses its advantage is a clean, quantitative result. Report cumulative regret with confidence bands over many simulation seeds, not a single run.
 
 
-### DSC-05: Crop Stress Detection from Satellite Time Series
+### DSC-04: Crop Stress Detection from Satellite Time Series
 
 **Areas.** Data Science, CV, Time Series, DL
 
@@ -81,7 +66,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Cloud masking and gap filling consume most of the project in practice, so budget for them early rather than discovering them late. Validation is the credibility problem: district yield is coarse and lagged, so state exactly what your label is and what it is not. The honest headline is the lead time in days, with uncertainty, and it is far more persuasive than a classification accuracy on a tidy tile dataset.
 
 
-### DSC-06: Market Price Forecasting with Honest Uncertainty
+### DSC-05: Market Price Forecasting with Honest Uncertainty
 
 **Areas.** Time Series, ML, Data Science, FDE
 
@@ -96,7 +81,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Seasonal naive is the baseline that humbles most forecasting projects, and a model that does not beat it has no result; establish it first. Agmarknet data is missing and irregular in ways that will shape your entire pipeline, so profile the gaps before modelling. Interval coverage is the deliverable: a 90 per cent interval that contains the truth 60 per cent of the time is worse than useless to someone deciding whether to hold their crop.
 
 
-### DSC-07: Backtest Integrity: Quantifying How Projects Fool Themselves
+### DSC-06: Backtest Integrity: Quantifying How Projects Fool Themselves
 
 **Areas.** Data Science, ML, Evaluation, FDE
 
@@ -111,7 +96,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Build the flawed backtest first and the corrected one second, so you can measure each correction’s effect. Multiple testing is the largest and least appreciated effect: searching 500 parameter combinations guarantees an impressive best result from pure noise, and demonstrating this with random data is the most convincing experiment in the project. The deliverable is the inflation table and a reusable, honest backtest harness, not a profitable strategy.
 
 
-### DSC-08: Volatility Forecasting Across Regimes
+### DSC-07: Volatility Forecasting Across Regimes
 
 **Areas.** Time Series, ML, DL, Data Science
 
@@ -126,7 +111,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** HAR-RV is the baseline to beat and it is deceptively strong; in most honest studies it is not beaten by much, and reporting a small or absent gain is the correct scientific outcome. Split evaluation by regime, since an aggregate error rate conceals that every model fails in exactly the week when forecasting matters. Use a Diebold-Mariano test rather than eyeballing error differences, so your conclusion about significance is defensible.
 
 
-### DSC-09: Explainable Credit Scoring with Fairness Constraints
+### DSC-08: Explainable Credit Scoring with Fairness Constraints
 
 **Areas.** ML, Trustworthy AI, Data Science, FDE
 
@@ -141,7 +126,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** A well-constructed logistic scorecard with binned features remains competitive with gradient boosting on tabular credit data and is natively explainable, so include it and be ready for it to win on the explainability-adjusted comparison. Fairness definitions conflict mathematically, so pick two, show that satisfying one violates the other, and explain the choice rather than claiming the model is fair. SHAP values are not reason codes; converting them into language a borrower can act on is real work and part of the deliverable.
 
 
-### DSC-10: Fraud Detection Under Extreme Imbalance and Drift
+### DSC-09: Fraud Detection Under Extreme Imbalance and Drift
 
 **Areas.** ML, Data Science, MLOps, FDE
 
@@ -156,7 +141,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Random splits leak the future into the past and make fraud detection look solved; use a temporal split and expect your metrics to fall sharply, which is the true picture. Evaluate at a fixed alert budget, precision in the top N alerts per day, because an analyst team can only review so many cases and AUC does not express that. Resampling techniques often help on a random split and fail on a temporal one, which is a clean experiment worth running and reporting.
 
 
-### DSC-11: Drift Detection That Alerts Only When It Matters
+### DSC-10: Drift Detection That Alerts Only When It Matters
 
 **Areas.** MLOps, ML, Data Science, FDE
 
@@ -171,7 +156,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Input drift and performance drift are different things, and conflating them is why monitors get muted; measure the correlation between your detector firing and actual accuracy falling, and report it. Confidence-based performance estimation without labels is the genuinely useful capability here, because labels arrive late or never. Report alert precision and the false alarm rate per month, which is the number that decides whether an operations team keeps the monitor on.
 
 
-### DSC-12: Do Explanations Agree With Each Other?
+### DSC-11: Do Explanations Agree With Each Other?
 
 **Areas.** Trustworthy AI, ML, Evaluation, Data Science
 
@@ -186,7 +171,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Synthetic data with a known generating function is the only setting where you can grade explanations against truth, so build that first and use the real dataset to show how the methods behave when truth is unavailable. Deletion and insertion curves are the standard faithfulness instruments and they frequently rank methods differently from how practitioners rank them. Correlated features break most attribution methods in a specific and demonstrable way, and demonstrating it is the heart of the project.
 
 
-### DSC-13: Fairness Across Conflicting Definitions
+### DSC-12: Fairness Across Conflicting Definitions
 
 **Areas.** Trustworthy AI, ML, Data Science
 
@@ -201,7 +186,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** The impossibility result is not a theoretical aside, it is the project’s spine: show it numerically on your own data so that the trade-off becomes concrete rather than quoted. Preprocessing, in-processing and post-processing mitigations behave very differently and the post-processing approach often wins on the metric while being hardest to defend ethically, which is worth discussing. State who is harmed by each choice; a fairness report without a named stakeholder is an arithmetic exercise.
 
 
-### DSC-14: Fraud Rings: Detection on Transaction Graphs
+### DSC-13: Fraud Rings: Detection on Transaction Graphs
 
 **Areas.** Graph ML, ML, DL, Data Science
 
@@ -216,7 +201,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Hand-crafted graph features in a gradient boosting model are a formidable baseline and frequently match graph neural networks on these datasets, so include them or your comparison is unconvincing. Evaluate at ring level: finding one member of a ring and missing eight is not a detection. Temporal leakage is severe in transaction graphs, so split by time and build the graph only from edges existing before the prediction point.
 
 
-### DSC-15: Knowledge Graph Completion for a Domain Corpus
+### DSC-14: Knowledge Graph Completion for a Domain Corpus
 
 **Areas.** Graph ML, NLP, LLM, Data Engineering
 
@@ -231,7 +216,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Standard benchmarks have known test leakage issues, which is exactly why RotatE and ComplEx look so strong; use the filtered setting and understand what it corrects for. The manual validation of predicted links is the honest part of this project and almost nobody does it, which is why it is worth doing: hit rate at 10 on a benchmark tells you much less than 50 hand-checked predictions. Extraction errors propagate into the graph and then into the predictions, so audit extraction quality separately.
 
 
-### DSC-16: Recommendation Beyond Accuracy: Diversity, Novelty and Feedback Loops
+### DSC-15: Recommendation Beyond Accuracy: Diversity, Novelty and Feedback Loops
 
 **Areas.** Graph ML, ML, Trustworthy AI, Data Science
 
@@ -246,7 +231,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** The feedback-loop simulation is the contribution and it is straightforward to build: recommend, sample simulated user responses biased toward what was shown, retrain, repeat, and plot catalogue coverage falling round by round. Popularity-biased baselines score deceptively well on offline accuracy metrics, which is itself the point. Report the Gini coefficient of exposure across items, since it makes the concentration effect legible at a glance.
 
 
-### DSC-17: Do Foundation Models Beat Classical Forecasting?
+### DSC-16: Do Foundation Models Beat Classical Forecasting?
 
 **Areas.** Time Series, ML, Generative AI, Evaluation
 
@@ -261,7 +246,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Seasonal naive and auto-ETS are the honest floor, and a surprising share of published comparisons omit them; your result is only credible with them present. Report by series characteristic, since the aggregate masks that foundation models help on short series with little history and lose on long, clean, strongly seasonal ones. Inference cost per series matters when forecasting a hundred thousand products nightly, so measure it.
 
 
-### DSC-18: Anomaly Detection on Multivariate Telemetry
+### DSC-17: Anomaly Detection on Multivariate Telemetry
 
 **Areas.** Time Series, ML, MLOps, Evaluation
 
@@ -276,7 +261,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Point-adjusted F1 is the scandal of this subfield: a detector that fires randomly once inside each anomaly window scores near-perfectly under it. Demonstrate that with a random baseline, then report unadjusted range-based metrics as your real results. Alert fatigue is the operational failure mode, so report alerts per day at your chosen threshold and ask whether a human could plausibly triage them.
 
 
-### DSC-19: Causal Inference from Observational Time Series
+### DSC-18: Causal Inference from Observational Time Series
 
 **Areas.** Data Science, Time Series, ML, Trustworthy AI
 
@@ -291,7 +276,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Parallel trends is the assumption that carries difference-in-differences and it must be checked visually and statistically in the pre-period, not asserted. Run placebo tests, applying the method to a date when nothing happened and to control units that were untreated, because a method that finds effects everywhere has found nothing. State the counterfactual in words before you compute anything; if you cannot state it clearly, the design is not ready.
 
 
-### DSC-20: Hierarchical Forecasting That Reconciles
+### DSC-19: Hierarchical Forecasting That Reconciles
 
 **Areas.** Time Series, ML, Data Science, FDE
 
@@ -306,7 +291,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Implement the reconciliation projection yourself once in numpy, because the matrix algebra is where the understanding lives and the library hides it. Report accuracy at every level; top-down helps aggregates and destroys bottom-level accuracy, and the aggregate-only report conceals that. Intermittent demand at the lowest level requires appropriate methods and appropriate metrics, since mean absolute percentage error is undefined when sales are zero.
 
 
-### DSC-21: Short-Term Electricity Load Forecasting for a Campus
+### DSC-20: Short-Term Electricity Load Forecasting for a Campus
 
 **Areas.** Time Series, ML, Sustainability, Data Science
 
@@ -319,6 +304,21 @@ Forecasting, causality, risk and honest measurement.
 **Tools.** Python, LightGBM, statsforecast, a temporal convolutional network or N-BEATS in PyTorch, MAPIE or quantile regression for intervals, pandas, matplotlib.
 
 **Where to start.** Weather is less useful than people assume at short horizons and more useful at 24 hours, so measure its contribution by horizon with an ablation. Holidays and the academic calendar dominate campus load, and a model that misses them will be accurate on average and badly wrong exactly when it matters. Probabilistic forecasts should be evaluated with pinball loss and coverage, because a scheduling decision needs the interval, not the mean.
+
+
+### DSC-21: Solar Generation Forecasting with Sky Imagery
+
+**Areas.** Time Series, CV, DL, Sustainability
+
+**Problem.** Forecast photovoltaic output at horizons of 5 to 60 minutes by combining a ground-based sky camera with satellite data and numerical weather prediction. Evaluate specifically on ramp events, the sudden output changes caused by passing cloud, since those are what destabilise a grid and what average error metrics completely conceal.
+
+**Why it matters.** Intermittency is the barrier to renewable penetration, and the horizon that matters is minutes, not days.
+
+**Data.** NREL solar measurement stations with colocated sky imagery, Open Climate Fix datasets including satellite and PV output, and a local installation’s generation data if you have access to one.
+
+**Tools.** Python, PyTorch with a convolutional or video model for the sky camera, optical flow for cloud motion, xarray for satellite data, LightGBM for the fusion model, pandas.
+
+**Where to start.** Persistence, forecasting that the next five minutes resemble the last five, is a genuinely hard baseline at short horizons and must anchor your results. Optical flow cloud advection is a strong classical method that deep models struggle to beat at the shortest horizons, so include it. Define ramp events precisely and report ramp detection separately, since that is the operationally meaningful metric and it is where your model will either earn its place or not.
 
 
 ### DSC-22: Water Resource Intelligence from Satellite and Ground Data
@@ -347,16 +347,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Investigate constraint based discovery admitting latent variables, extended to a regime switching temporal setting, with stability selection to control false discoveries. Validate against known historical transmission episodes and against synthetic data with a planted ground truth graph. Quantify the hedging benefit of the recovered graph relative to a correlation baseline.
 
 
-### DSC-24: Adversarially Robust Fraud Detection for High Frequency Payment Streams with Concept Drift
-
-**Areas.** Cyber Security, Streaming Machine Learning
-
-**Problem.** Payment fraud detectors face an adversary that observes rejection decisions and adapts, producing a drift that is strategic rather than natural. Detectors that adapt to drift can be deliberately poisoned by an adversary who feeds benign patterns to shift the decision boundary before attacking. The open problem is a streaming detector that distinguishes strategic drift from natural drift and that bounds the damage an adaptive adversary can inflict on the model through its own feedback loop.
-
-**Where to start.** Consider a game theoretic formulation in which the update rule is itself the strategy, with robust aggregation of feedback and delayed label handling since fraud labels arrive weeks late. Evaluate against a simulated adaptive adversary rather than only against replayed historical fraud. Report cost weighted metrics reflecting the asymmetry between false positives and missed fraud.
-
-
-### DSC-25: Explainable Portfolio Construction with Counterfactual Guarantees for Regulatory Audit
+### DSC-24: Explainable Portfolio Construction with Counterfactual Guarantees for Regulatory Audit
 
 **Areas.** Explainable AI, Optimisation
 
@@ -365,7 +356,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Investigate optimisation formulations with built in sparsity and monotonicity structure so that explanation is intrinsic rather than post hoc. Define and measure explanation stability under bounded input perturbation. Test whether intrinsic explainability costs measurable risk adjusted return, and quantify that cost honestly.
 
 
-### DSC-26: Counterfactual Fair Risk Prediction under Differential Measurement Error across Demographic Groups
+### DSC-25: Counterfactual Fair Risk Prediction under Differential Measurement Error across Demographic Groups
 
 **Areas.** Data Science, Fairness, Causal Inference
 
@@ -374,7 +365,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Consider latent variable models with group specific measurement models identified through validation subsamples or instrumental structure, with sensitivity analysis over unidentified parameters. Demonstrate on a condition with documented diagnostic disparity. Report how conclusions about fairness change once measurement error is modelled explicitly.
 
 
-### DSC-27: Causal Discovery of Occupant Behaviour and Building Response for Actionable Energy Recommendation
+### DSC-26: Causal Discovery of Occupant Behaviour and Building Response for Actionable Energy Recommendation
 
 **Areas.** Data Science, Causal Inference
 
@@ -383,16 +374,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Investigate single subject causal designs with time series confounding adjustment, augmented by opportunistic randomisation embedded in the recommendation delivery itself. Validate against deliberately randomised interventions in a subset of homes. Report the gap between correlational and causal recommendation effectiveness.
 
 
-### DSC-28: Low Signal Lateral Movement Detection in Enterprise Graphs under Extreme Base Rate Imbalance
-
-**Areas.** Graph Learning, Anomaly Detection
-
-**Problem.** An advanced intruder moves slowly through an enterprise network using credentials and protocols that are individually legitimate. Detection therefore depends on the structure of the sequence of accesses rather than any single event, and the base rate is such that a detector with excellent laboratory precision produces thousands of daily false alerts at enterprise scale. The open problem is a graph based detector whose alert volume is operationally sustainable at realistic base rates while detecting campaigns that unfold over weeks.
-
-**Where to start.** Explore temporal graph representation learning over authentication and process lineage, with detection framed as identifying anomalous subgraph evolution rather than anomalous nodes. Evaluate with realistic red team campaigns embedded in genuine enterprise telemetry. Report detection rate at a fixed analyst budget of alerts per day.
-
-
-### DSC-29: Statistical Validation of Autonomous Driving Safety with Feasible Sample Size Requirements
+### DSC-27: Statistical Validation of Autonomous Driving Safety with Feasible Sample Size Requirements
 
 **Areas.** Data Science, Statistical Inference
 
@@ -401,7 +383,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore importance sampling over a calibrated scenario distribution combined with simulation and real world evidence in a formal evidence combination framework, with sensitivity analysis over the distributional assumptions. Quantify how much the claim weakens as assumptions are relaxed. Engage with regulatory frameworks in the discussion.
 
 
-### DSC-30: Transferable Remaining Useful Life Prediction across Machines with Few Observed Failures
+### DSC-28: Transferable Remaining Useful Life Prediction across Machines with Few Observed Failures
 
 **Areas.** Machine Learning, Prognostics
 
@@ -410,7 +392,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore physics guided degradation representations that are more transferable than raw signal features, with hierarchical models sharing structure across machines while permitting machine specific deviation. Evaluate with strict machine wise holdout, never random splits over sensor windows. Report prediction intervals and their empirical coverage on unseen machines.
 
 
-### DSC-31: Digital Twin Synchronisation under Model Drift with Quantified Fidelity Guarantees
+### DSC-29: Digital Twin Synchronisation under Model Drift with Quantified Fidelity Guarantees
 
 **Areas.** Data Science, Simulation
 
@@ -419,7 +401,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore residual analysis between twin predictions and observed behaviour, mapped to a decision specific fidelity metric, with automated recalibration triggering. Evaluate on an asset undergoing genuine wear and maintenance over an extended period. Demonstrate that decisions gated on fidelity outperform decisions made regardless of it.
 
 
-### DSC-32: Human Centric Scheduling with Learned Operator Capability and Fatigue Models
+### DSC-30: Human Centric Scheduling with Learned Operator Capability and Fatigue Models
 
 **Areas.** Machine Learning, Operations Research
 
@@ -428,7 +410,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore learned individual capability models integrated into a scheduling formulation with fairness and workload equity constraints, and explicit governance on how individual level inferences may be used. Evaluate against realised throughput and against operator acceptance. Treat the ethical analysis as a substantive section, not a disclaimer.
 
 
-### DSC-33: Probabilistic Renewable Generation Forecasting with Calibrated Extreme Ramp Events
+### DSC-31: Probabilistic Renewable Generation Forecasting with Calibrated Extreme Ramp Events
 
 **Areas.** Machine Learning, Probabilistic Forecasting
 
@@ -437,7 +419,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore extreme value informed distributional forecasting with spatial correlation across sites, since simultaneous ramps across a region drive system risk. Evaluate with tail specific proper scoring rules and event based verification. Quantify the reserve capacity reduction achievable at unchanged reliability.
 
 
-### DSC-34: Causal Evaluation of Demand Response Programmes with Endogenous Participation
+### DSC-32: Causal Evaluation of Demand Response Programmes with Endogenous Participation
 
 **Areas.** Data Science, Causal Inference
 
@@ -446,7 +428,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore instrumental variable and regression discontinuity designs arising from programme eligibility rules, with sensitivity analysis over unmeasured confounding. Compare estimates against any randomised subset available. Quantify how much reported savings change when selection is properly handled.
 
 
-### DSC-35: Demand Forecasting under Censored Observation and Endogenous Pricing Decisions
+### DSC-33: Demand Forecasting under Censored Observation and Endogenous Pricing Decisions
 
 **Areas.** Machine Learning, Econometrics
 
@@ -455,7 +437,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore joint modelling of the demand process and the historical decision policy, with identification supported by exploration naturally present in the record such as pricing errors and stockout timing. Validate on a period containing deliberate randomised pricing. Quantify the profit consequence of ignoring the feedback loop.
 
 
-### DSC-36: Detection of Coordinated Fraudulent Sellers and Synthetic Reviews in Evolving Marketplace Graphs
+### DSC-34: Detection of Coordinated Fraudulent Sellers and Synthetic Reviews in Evolving Marketplace Graphs
 
 **Areas.** Cyber Security, Graph Analytics
 
@@ -464,7 +446,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore temporal graph analysis of co occurrence and timing patterns across accounts, with detection of coordination rather than of individual fraudulence, evaluated against adaptive adversaries that randomise timing. Use confirmed enforcement outcomes as ground truth. Report detection latency from campaign initiation, which determines the harm prevented.
 
 
-### DSC-37: Causal Estimation of Assortment and Placement Effects under Interference between Products
+### DSC-35: Causal Estimation of Assortment and Placement Effects under Interference between Products
 
 **Areas.** Data Science, Causal Inference
 
@@ -473,7 +455,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore experimental designs with cluster randomisation over substitution communities inferred from purchase data, with estimators that model interference explicitly. Validate against holdout store experiments. Quantify the extent to which naive analyses overstate incrementality.
 
 
-### DSC-38: Learner Knowledge Tracing with Causal Validity for Intervention Rather than Prediction
+### DSC-36: Learner Knowledge Tracing with Causal Validity for Intervention Rather than Prediction
 
 **Areas.** Machine Learning, Educational Data Mining
 
@@ -482,7 +464,7 @@ Forecasting, causality, risk and honest measurement.
 **Where to start.** Explore models with an explicit causal structure over practice and mastery, identified through the randomisation naturally present in item scheduling or through embedded experimentation. Validate with a randomised trial measuring learning gain, not held out prediction. Report the divergence between predictive ranking and intervention value.
 
 
-### DSC-39: Fair and Auditable Algorithmic Allocation of Public Resources with Contestability by Affected Individuals
+### DSC-37: Fair and Auditable Algorithmic Allocation of Public Resources with Contestability by Affected Individuals
 
 **Areas.** Data Science, Algorithmic Governance
 

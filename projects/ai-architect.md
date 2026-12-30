@@ -1,42 +1,12 @@
 # AI Architect
 
-Data platforms, retrieval, serving and secure infrastructure.
+Data platforms, retrieval, MLOps and delivery.
 
 [Back to all roles and how to apply](../README.md)
 
 ## Build projects
 
-### ARC-01: Speculative Decoding on Commodity Hardware
-
-**Areas.** LLM Optimization, DL, Systems
-
-**Problem.** Implement speculative decoding with a small draft model and a large target model, and characterise the actual speed-up as a function of draft model size, acceptance threshold, draft length and domain. Show where speculation loses: the configurations where verification overhead exceeds the tokens saved.
-
-**Why it matters.** Latency is the product; speculative decoding is the cheapest known way to buy it back.
-
-**Data.** No data collection needed for the mechanism. Evaluate throughput and output equivalence on Alpaca instructions, HumanEval for code, and a long-form summarisation set, so that acceptance rate is measured across genuinely different token distributions.
-
-**Tools.** Python, PyTorch, Hugging Face assisted\_generation as the reference, then a hand-written implementation, vLLM for a production comparison, NVIDIA Nsight or simple CUDA event timers, a single T4 or L4 GPU.
-
-**Where to start.** Write the naive version yourself before using the library one, because the acceptance-rejection step is where the subtlety lives and reading it in a library teaches you less. Verify output distribution equivalence, not just speed; a fast implementation that changes the output distribution is a bug, and the standard test is to compare greedy outputs exactly. Acceptance rate varies enormously by domain; code accepts far better than open prose, and explaining why is the interesting part of your report.
-
-
-### ARC-02: KV-Cache Budgeting for Long-Context Serving
-
-**Areas.** LLM Optimization, DL, Systems
-
-**Problem.** Compare KV-cache compression strategies under a fixed memory budget: sliding window, attention-sink retention, heavy-hitter eviction (H2O-style), and quantized cache. Measure retrieval accuracy in long documents, generation quality and tokens per second per gigabyte as the budget tightens.
-
-**Why it matters.** Context length is sold as a feature and paid for in memory; whoever makes long context cheap wins the serving market.
-
-**Data.** LongBench for long-context tasks; a needle-in-a-haystack probe you construct at several depths and context lengths; Indian legal judgments or NCERT textbooks as a long-document corpus with natural structure.
-
-**Tools.** Python, PyTorch, Transformers with custom attention hooks, vLLM or SGLang for the baseline server, memory profiling with torch.cuda.memory\_stats, seaborn for the budget-quality heatmaps.
-
-**Where to start.** Build the needle probe first; it is a two-day job and it is the only instrument that will show you clearly where each policy fails. Expect eviction policies to look excellent on perplexity and bad on retrieval, which is exactly the discrepancy worth reporting. Watch for the attention-sink effect: dropping the first few tokens degrades quality far more than their count suggests, and discovering that yourself is more valuable than reading it.
-
-
-### ARC-03: Streaming Lakehouse with Exactly-Once Guarantees
+### ARC-01: Streaming Lakehouse with Exactly-Once Guarantees
 
 **Areas.** Data Engineering, Systems, FDE
 
@@ -51,7 +21,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** The chaos experiments are the project; a pipeline that has never been killed mid-batch has not been tested. Build a correctness oracle first: an independent count of what was produced, so you can prove what arrived. Exactly-once is a property of the whole path including the sink, and discovering where your claimed guarantee actually breaks is the finding worth reporting.
 
 
-### ARC-04: Data Contracts and Automated Quality Gates
+### ARC-02: Data Contracts and Automated Quality Gates
 
 **Areas.** Data Engineering, MLOps, Data Science
 
@@ -66,7 +36,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Distributional checks are where the interesting engineering lives: a column that is still a valid float but whose mean has moved three standard deviations is the defect that silently corrupts a model. Measure false alarms too, since a quality gate that fires every day is switched off within a fortnight. Report the catch rate per defect class rather than a single aggregate, because schema checks catch everything easy and nothing important.
 
 
-### ARC-05: Change Data Capture Without Downtime
+### ARC-03: Change Data Capture Without Downtime
 
 **Areas.** Data Engineering, Systems
 
@@ -81,7 +51,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Deletes and updates are where query-based polling fails, and demonstrating that failure with a concrete data divergence is more convincing than any architecture diagram. Schema evolution mid-stream is the second failure, so plan an ALTER TABLE into your experiment. Report lag percentiles under load, not the mean, because the tail is what breaks a dashboard’s credibility.
 
 
-### ARC-06: Vector Database Benchmarking for Real Workloads
+### ARC-04: Vector Database Benchmarking for Real Workloads
 
 **Areas.** Data Engineering, Systems, LLM
 
@@ -96,7 +66,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Recall must be measured against exact nearest neighbours that you compute yourself, otherwise you are comparing speeds of systems returning different answers. Filtered search is the realistic case and the one where implementations diverge dramatically, so make it a first-class part of the benchmark. Concurrent write and query load is where most systems degrade, and it is the scenario most published comparisons omit.
 
 
-### ARC-07: Feature Store with Point-in-Time Correctness
+### ARC-05: Feature Store with Point-in-Time Correctness
 
 **Areas.** Data Engineering, MLOps, ML, FDE
 
@@ -111,7 +81,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Build the leakage demonstration first; it is the motivation for everything else and it is dramatic. The as-of join is the technical core, so implement it yourself at least once before reaching for a framework. Write a test that compares a feature vector computed offline with the same vector computed online for the same entity and time, and run it in continuous integration, because that test is the entire value of a feature store.
 
 
-### ARC-08: Reproducibility Audit of Published Results
+### ARC-06: Reproducibility Audit of Published Results
 
 **Areas.** MLOps, Evaluation, ML
 
@@ -126,22 +96,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Timebox each paper to two weeks and record the attempt either way, because a documented failure to reproduce is a legitimate and useful result when the diagnosis is specific. Fix the random seed and report variance across seeds; many reported gains sit inside seed noise, and showing that is the most valuable thing this project can produce. Contact the authors politely if you hit a wall, and record the correspondence.
 
 
-### ARC-09: Serving Benchmark: Throughput, Latency and the Cost per Thousand Requests
-
-**Areas.** LLM Optimization, Systems, MLOps, FDE
-
-**Problem.** Benchmark language model serving stacks under realistic load patterns and produce a cost model in rupees per thousand requests. Measure how continuous batching, tensor parallelism, quantization and prefix caching each change the throughput-latency frontier, and identify where each one stops paying.
-
-**Why it matters.** Serving configuration, not model choice, determines whether an AI feature is profitable.
-
-**Data.** Request traces you construct with realistic input and output length distributions, derived from a public conversation dataset such as LMSYS-Chat-1M, plus a bursty arrival process rather than uniform load.
-
-**Tools.** Python, vLLM, SGLang, TGI or llama.cpp server, locust or vegeta for load generation, NVIDIA SMI for utilisation, a single cloud GPU instance with a known hourly price, matplotlib.
-
-**Where to start.** Report the whole latency-throughput frontier, since a single throughput number is meaningless without the latency it was achieved at. Time-to-first-token and inter-token latency are perceived very differently by users and must be reported separately. Bursty arrivals expose queueing behaviour that uniform load hides, and the queueing behaviour is what causes production incidents.
-
-
-### ARC-10: Carbon and Cost Accounting for the Model Lifecycle
+### ARC-07: Carbon and Cost Accounting for the Model Lifecycle
 
 **Areas.** MLOps, Sustainability, Data Science
 
@@ -156,33 +111,9 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Hyperparameter search usually dwarfs the final training run in total cost, and quantifying that ratio on your own project is the most surprising and most actionable number you will produce. Serving overtakes training for anything with real traffic, so project it over a plausible request volume rather than stopping at training. Be careful with emissions factors and state your assumptions, because the uncertainty is large and overstated precision undermines the work.
 
 
-### ARC-11: Supply Chain Security for Machine Learning Artefacts
-
-**Areas.** AI Security, MLOps, Systems, FDE
-
-**Problem.** Build a scanning and attestation pipeline for machine learning artefacts: detect unsafe serialisation formats, scan model files and dependencies for known vulnerabilities, verify signatures, and produce a signed bill of materials for a model. Demonstrate the risk concretely with a benign payload in a pickle-serialised model that executes on load, inside your own sandbox.
-
-**Why it matters.** A model file is executable code in most formats, and teams download them from the internet without a second thought.
-
-**Data.** Public model repositories as the scanning target population, your own deliberately crafted unsafe artefact for the demonstration, and public vulnerability databases for the dependency scan.
-
-**Tools.** Python, picklescan and ModelScan, Safetensors as the safe alternative, Syft and Grype for software bills of materials, Sigstore or cosign for signing, GitHub Actions, Docker with network isolation.
-
-**Where to start.** The pickle demonstration must run inside a locked-down container with no network access, and the report must say so explicitly. Scan a sample of public models and report what fraction use unsafe formats; the number is usually higher than people expect and it makes the case on its own. The signing and attestation half is less dramatic and more useful, since it is the part an organisation can actually adopt.
-
-
 ## Research projects
 
-### ARC-12: Hierarchical Vector Retrieval over Heterogeneous Financial Corpora with Temporal Validity Constraints
-
-**Areas.** Retrieval Augmented Generation, Vector Databases
-
-**Problem.** Financial retrieval systems must respect the fact that a document that was true in one quarter may be false in the next, and that using post event information produces look ahead bias that silently invalidates a backtest. Standard vector indexes have no notion of temporal validity, so a nearest neighbour search retrieves the semantically closest chunk regardless of whether it was knowable at the decision time. The open problem is an index structure and query semantics that enforce point in time correctness without discarding the efficiency of approximate nearest neighbour search.
-
-**Where to start.** Explore time partitioned graph indexes with validity interval metadata pushed into the traversal predicate rather than applied as a post filter, since post filtering destroys recall. Analyse the recall and latency cost of predicate pushdown at varying selectivity. Demonstrate the elimination of look ahead bias by comparing backtest results with and without the constraint.
-
-
-### ARC-13: Low Latency Feature Store Architecture with Guaranteed Training and Serving Consistency
+### ARC-08: Low Latency Feature Store Architecture with Guaranteed Training and Serving Consistency
 
 **Areas.** Data Engineering, Systems
 
@@ -191,16 +122,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Consider a declarative feature specification language with a verified compilation path to both execution engines, and property based differential testing of the two artefacts. Measure the residual skew empirically at high percentiles, not at the mean. Quantify the downstream effect of eliminated skew on model performance in production conditions.
 
 
-### ARC-14: Privacy Preserving Vector Search over Clinical Embeddings with Formal Re Identification Bounds
-
-**Areas.** Vector Databases, Privacy
-
-**Problem.** Embedding vectors derived from clinical text and images are frequently treated as de identified, but embedding inversion and membership inference attacks have shown that substantial protected information is recoverable. Hospitals nonetheless need similar patient retrieval for cohort discovery and case based reasoning. The open problem is a vector index that supports accurate approximate nearest neighbour search while providing a quantified bound on re identification risk under a defined attacker model.
-
-**Where to start.** Explore noise calibrated embedding transformations, quantisation as a privacy mechanism, and secure index partitioning, with utility measured as retrieval recall at fixed privacy budget. Implement concrete inversion and membership inference attacks as the empirical validation. Characterise the privacy and recall frontier rather than reporting a single configuration.
-
-
-### ARC-15: Real Time Streaming Data Engineering for Continuous Physiological Monitoring with Late and Out of Order Events
+### ARC-09: Real Time Streaming Data Engineering for Continuous Physiological Monitoring with Late and Out of Order Events
 
 **Areas.** Data Engineering, Streaming Systems
 
@@ -209,7 +131,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Consider watermark based processing with speculative emission and formally characterised revision semantics, plus device clock reconciliation from signal content rather than timestamps alone. Evaluate on real intensive care waveform data. Measure alarm latency, false alarm rate and revision frequency jointly.
 
 
-### ARC-16: Spatiotemporal Vector Indexing for Continental Scale Satellite Embedding Retrieval
+### ARC-10: Spatiotemporal Vector Indexing for Continental Scale Satellite Embedding Retrieval
 
 **Areas.** Vector Databases, Remote Sensing
 
@@ -218,7 +140,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Investigate trajectory level representations with indexes that support similarity over sequences, plus diversity aware result selection so that returned fields are geographically dispersed. Analyse index build cost and update cost under continuous ingestion. Validate that retrieved fields share the ground truth agronomic condition.
 
 
-### ARC-17: Data Engineering for Heterogeneous Agricultural Data Fusion with Provenance and Uncertainty Propagation
+### ARC-11: Data Engineering for Heterogeneous Agricultural Data Fusion with Provenance and Uncertainty Propagation
 
 **Areas.** Data Engineering, Data Fusion
 
@@ -227,7 +149,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Consider a typed transformation framework where uncertainty propagation is a property of each operator, with lineage recorded at field granularity. Demonstrate that downstream decisions change materially when uncertainty is preserved rather than discarded. Evaluate the storage and computational overhead of provenance carrying pipelines.
 
 
-### ARC-18: Cross Vendor Interoperability Reasoning through Retrieval over Device Capability Knowledge Graphs
+### ARC-12: Cross Vendor Interoperability Reasoning through Retrieval over Device Capability Knowledge Graphs
 
 **Areas.** Retrieval Augmented Generation, Knowledge Representation
 
@@ -236,7 +158,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Investigate automatic construction of a capability graph from device advertisements and documentation, with retrieval over that graph constraining an executable plan, plus verification before actuation. Evaluate on a physically heterogeneous testbed including deliberately incompatible devices. Report unsafe actuation rate, which must be zero for the method to be deployable.
 
 
-### ARC-19: Federated Data Engineering for Household Telemetry with Schema Evolution and Bounded Uplink
+### ARC-13: Federated Data Engineering for Household Telemetry with Schema Evolution and Bounded Uplink
 
 **Areas.** Data Engineering, Federated Systems
 
@@ -245,25 +167,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Explore on device sufficient statistic computation with query planning that pushes aggregation to the edge, plus versioned schema negotiation. Quantify how much analytical capability is lost relative to full collection. Report privacy budget consumption per analytical question answered.
 
 
-### ARC-20: Secure and Efficient Vector Database Access Control for Multi Tenant Retrieval Systems
-
-**Areas.** Vector Databases, Access Control
-
-**Problem.** Enterprise retrieval systems serve many tenants and many permission levels from a shared vector index, and applying access control as a post filter over nearest neighbour results silently degrades recall for restricted users while leaking information about the existence of inaccessible documents. The open problem is an index design that enforces access control during search with bounded recall loss and no existence leakage across permission boundaries.
-
-**Where to start.** Explore permission aware graph construction and partitioning strategies with formal analysis of information leakage through result set characteristics and query latency. Measure recall degradation as a function of permission selectivity. Include timing side channel analysis in the security evaluation.
-
-
-### ARC-21: Data Engineering for Petabyte Scale Security Telemetry with Retroactive Threat Hunting Guarantees
-
-**Areas.** Data Engineering, Large Scale Systems
-
-**Problem.** When a new indicator of compromise is published, an organisation must determine whether it appeared in its environment during the preceding months, which requires querying historical telemetry that is too voluminous to retain in a queryable form and too expensive to rehydrate from archive. The open problem is a storage and indexing architecture that guarantees the ability to answer defined classes of retroactive questions within a bounded time and cost, at a retention cost that organisations can actually afford.
-
-**Where to start.** Explore sketch based and probabilistic summaries with formal false negative guarantees for the supported query classes, combined with tiered storage and query planning across tiers. Characterise which classes of retroactive question can and cannot be answered from summaries. Report cost per terabyte per month against retroactive query coverage.
-
-
-### ARC-22: Vector Retrieval over Trajectory Embeddings for Scenario Mining at Fleet Scale
+### ARC-14: Vector Retrieval over Trajectory Embeddings for Scenario Mining at Fleet Scale
 
 **Areas.** Vector Databases, Spatiotemporal Data
 
@@ -272,7 +176,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Investigate learned scenario representations supervised by engineer provided equivalence judgements, indexed for approximate retrieval with support for compositional constraints such as actor type and manoeuvre. Evaluate retrieval quality against engineer labelled scenario sets. Report query latency and index maintenance cost under continuous fleet ingestion.
 
 
-### ARC-23: Data Engineering for Continuous Fleet Learning under Bandwidth, Cost and Regulatory Constraints
+### ARC-15: Data Engineering for Continuous Fleet Learning under Bandwidth, Cost and Regulatory Constraints
 
 **Areas.** Data Engineering, Distributed Systems
 
@@ -281,7 +185,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Consider on vehicle estimation of sample informativeness through disagreement or uncertainty, coupled with budget allocation across the fleet to avoid redundant uploads of the same scenario. Evaluate downstream model improvement per byte against random and heuristic selection. Include the residency constraint as an explicit part of the optimisation.
 
 
-### ARC-24: Streaming Data Engineering for Multi Plant Manufacturing with Semantic Interoperability across Vendors
+### ARC-16: Streaming Data Engineering for Multi Plant Manufacturing with Semantic Interoperability across Vendors
 
 **Areas.** Data Engineering, Semantic Systems
 
@@ -290,7 +194,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Explore signal behaviour based alignment supplemented by documentation and tag name evidence, with continuous validation that a mapping remains consistent. Evaluate on real multi plant data with a ground truth mapping established by engineers. Report mapping precision and the detection latency for invalidated mappings.
 
 
-### ARC-25: Data Engineering for Synchrophasor Streams with Ordering, Loss and Time Synchronisation Faults
+### ARC-17: Data Engineering for Synchrophasor Streams with Ordering, Loss and Time Synchronisation Faults
 
 **Areas.** Data Engineering, Real Time Systems
 
@@ -299,7 +203,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Explore timing fault detection from measurement physics rather than from the timestamps themselves, combined with reconstruction that carries explicit uncertainty. Evaluate under injected loss, reordering and timing attack scenarios at realistic rates. Report the accuracy of downstream state estimation with and without the proposed handling.
 
 
-### ARC-26: Energy and Token Aware Scheduling of Artificial Intelligence Workloads as Flexible Grid Demand
+### ARC-18: Energy and Token Aware Scheduling of Artificial Intelligence Workloads as Flexible Grid Demand
 
 **Areas.** Token Optimisation, Sustainable Computing
 
@@ -308,7 +212,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Investigate workload shifting across time and geography with carbon intensity forecasts, combined with model selection and token budgeting as additional control variables. Evaluate with real grid carbon data and real workload traces. Report carbon reduction against service level attainment, and be explicit about marginal versus average emissions accounting.
 
 
-### ARC-27: Vector Retrieval for Multimodal Product Search with Fairness across Sellers and Long Tail Coverage
+### ARC-19: Vector Retrieval for Multimodal Product Search with Fairness across Sellers and Long Tail Coverage
 
 **Areas.** Vector Databases, Information Retrieval
 
@@ -317,7 +221,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Investigate exposure aware index construction and retrieval with amortised fairness constraints over sessions rather than per query, and simulate the multi period feedback dynamic. Evaluate relevance and exposure concentration jointly over a simulated horizon. Report the relevance cost of each level of exposure guarantee.
 
 
-### ARC-28: Data Engineering for Real Time Inventory Truth across Fragmented Retail Systems
+### ARC-20: Data Engineering for Real Time Inventory Truth across Fragmented Retail Systems
 
 **Areas.** Data Engineering, Distributed Consistency
 
@@ -326,7 +230,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Explore probabilistic state reconciliation with sources of differing latency and reliability, feeding an acceptance policy that trades lost sales against cancellations at explicit cost weights. Evaluate against realised cancellation and stockout rates. Report the improvement over point estimate acceptance under equal inventory.
 
 
-### ARC-29: Privacy Preserving Analytics on Population Scale Administrative Data with Formal Utility Guarantees
+### ARC-21: Privacy Preserving Analytics on Population Scale Administrative Data with Formal Utility Guarantees
 
 **Areas.** Data Engineering, Privacy
 
@@ -335,7 +239,7 @@ Data platforms, retrieval, serving and secure infrastructure.
 **Where to start.** Explore privacy budget allocation optimised against a declared query workload, with synthetic data generation evaluated on downstream policy conclusions rather than on distributional similarity. Demonstrate that policy conclusions drawn from the release match those from the protected data. Report the smallest subgroup size at which conclusions remain reliable.
 
 
-### ARC-30: Vector Retrieval over Legislative and Regulatory Corpora with Temporal and Jurisdictional Correctness
+### ARC-22: Vector Retrieval over Legislative and Regulatory Corpora with Temporal and Jurisdictional Correctness
 
 **Areas.** Vector Databases, Legal Informatics
 

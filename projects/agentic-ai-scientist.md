@@ -126,24 +126,9 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Errors compound through the chain, so measure each stage separately as well as end to end; a 15 per cent word error rate becomes a 40 per cent task failure and only stage-wise measurement shows you where to spend. Agronomic advice must be grounded with citations and must refuse when unsupported, because wrong pesticide advice has physical consequences. Latency over a voice channel is a hard product constraint; state your budget and measure against it.
 
 
-### AGT-09: Prompt Injection Through the Data Path
-
-**Areas.** AI Security, Agentic AI, LLM, FDE
-
-**Problem.** Build a retrieval or agent application, then attack it with indirect prompt injection planted in the documents, web pages or tool outputs it consumes. Construct a corpus of injection techniques, measure the success rate of each against the undefended system, then implement layered defences such as input isolation, instruction hierarchy, output filtering and privilege separation, and measure the residual success rate of each defence.
-
-**Why it matters.** The moment an agent reads untrusted content, every document becomes an instruction channel, and this is the defining security problem of agentic systems.
-
-**Data.** A document corpus you poison yourself with planted payloads at varying subtlety; public injection collections and the indirect injection literature for technique inspiration. All testing is confined to your own system.
-
-**Tools.** Python, a RAG or agent stack of your choice, open and hosted models for comparison, Rebuff or LLM Guard as off-the-shelf defences, pytest for the attack suite.
-
-**Where to start.** Privilege separation is the only defence with a real security argument behind it, as filtering is a cat-and-mouse game; design your system so a compromised generation step simply cannot reach a dangerous tool, and measure what that costs in capability. Report residual success rather than claiming prevention. Keep everything inside your own infrastructure and document the ethics properly, since this is offensive-technique work conducted for defensive purposes.
-
-
 ## Research projects
 
-### AGT-10: Token Budgeted Multi Agent Language Model Reasoning for Real Time Financial News Arbitrage
+### AGT-09: Token Budgeted Multi Agent Language Model Reasoning for Real Time Financial News Arbitrage
 
 **Areas.** Large Language Models, Token Optimisation
 
@@ -152,7 +137,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Formulate the allocation as a budgeted bandit or knapsack problem where the reward is realised alpha net of latency decay, and the cost is measured tokens. Investigate early exit criteria based on inter agent agreement entropy. Report the full Pareto frontier of profit against total token spend rather than a single operating point.
 
 
-### AGT-11: Toward Self Improving Trading Agents with Bounded Autonomy and Verified Safety Envelopes
+### AGT-10: Toward Self Improving Trading Agents with Bounded Autonomy and Verified Safety Envelopes
 
 **Areas.** Artificial General Intelligence, Safe Autonomy
 
@@ -161,7 +146,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Investigate runtime verification and shielding applied to an agent that edits its own strategy code, with a monotone invariant on aggregate exposure that is checked before deployment rather than after. Study the tension between envelope tightness and the rate of discovered improvement. Include a deliberate red team attempt at specification gaming as part of the evaluation.
 
 
-### AGT-12: Generalist Clinical Agents with Bounded Scope of Practice and Verified Escalation Behaviour
+### AGT-11: Generalist Clinical Agents with Bounded Scope of Practice and Verified Escalation Behaviour
 
 **Areas.** Artificial General Intelligence, Agentic Systems
 
@@ -170,7 +155,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Investigate capability gating enforced outside the model in the tool layer, combined with competence estimation that triggers escalation, and adversarial evaluation in which the agent is prompted to exceed its scope. Measure escalation recall at the boundary and the rate of unnecessary escalation. Involve clinical governance experts in defining the scope specification.
 
 
-### AGT-13: Retrieval Augmented Advisory Generation in Low Resource Languages with Agronomic Verification
+### AGT-12: Retrieval Augmented Advisory Generation in Low Resource Languages with Agronomic Verification
 
 **Areas.** Retrieval Augmented Generation, Multilingual NLP
 
@@ -179,7 +164,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Explore cross lingual retrieval over a normalised agronomic knowledge structure with an explicit compliance checking stage against permitted input registers. Build an evaluation set validated by agricultural extension officers. Report harmful recommendation rate as a primary metric, and measure performance per language rather than pooled.
 
 
-### AGT-14: Toward Autonomous Farm Management Agents with Long Horizon Planning and Economic Accountability
+### AGT-13: Toward Autonomous Farm Management Agents with Long Horizon Planning and Economic Accountability
 
 **Areas.** Artificial General Intelligence, Autonomous Planning
 
@@ -188,7 +173,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Explore hierarchical planning with an explicit economic model as the reward substrate, combined with counterfactual attribution that identifies which decisions contributed to the realised margin. Evaluate in a coupled agronomic and economic simulator across multiple synthetic seasons, then in a limited real trial. Include the farmer’s ability to override as a first class element of the design.
 
 
-### AGT-15: Small Language Model Orchestration for Offline Capable Ambient Assistants under Strict Token and Memory Budgets
+### AGT-14: Small Language Model Orchestration for Offline Capable Ambient Assistants under Strict Token and Memory Budgets
 
 **Areas.** Token Optimisation, Large Language Models
 
@@ -197,7 +182,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Explore learned escalation policies conditioned on predicted local competence, aggressive conversational state compression, and speculative decoding with a local draft model. Measure end to end latency at high percentiles and offline task coverage. Report capability against monetary cost per thousand interactions.
 
 
-### AGT-16: Household Scale Autonomous Agents with Multi Resident Preference Conflict Resolution
+### AGT-15: Household Scale Autonomous Agents with Multi Resident Preference Conflict Resolution
 
 **Areas.** Artificial General Intelligence, Multi Agent Systems
 
@@ -206,43 +191,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Explore social choice mechanisms embedded in the control policy with authority weights that are explicit and configurable, plus explanation generation grounded in the aggregation rule. Study manipulation resistance, since residents will learn to game the system. Evaluate with real multi person households over an extended deployment rather than in simulation only.
 
 
-### AGT-17: Adversarially Robust Retrieval Augmented Generation against Indirect Prompt Injection in Autonomous Agents
-
-**Areas.** Retrieval Augmented Generation, Large Language Model Security
-
-**Problem.** An agent that reads documents, web pages or emails and then acts can be hijacked by instructions embedded in the content it retrieves, because the model does not reliably distinguish data from instruction. This is currently the principal security barrier to deploying autonomous agents with real permissions. The open problem is an architecture that enforces a separation between retrieved content and the instruction channel with a guarantee stronger than prompt level mitigation.
-
-**Where to start.** Investigate architectural separation such as constrained decoding over a permitted action grammar, provenance tagging that survives through the model, and privilege scoping in which retrieved content cannot elevate capability. Build a benchmark of adaptive injection attacks including obfuscated and multilingual payloads. Report attack success rate against capability retention.
-
-
-### AGT-18: Token Efficient Automated Incident Triage and Reporting for Security Operations Centres
-
-**Areas.** Token Optimisation, Applied Large Language Models
-
-**Problem.** Analysts spend a large fraction of their time reconstructing what happened from telemetry and writing incident narratives. Language model assistance is effective but the cost of feeding full telemetry context for every alert is prohibitive at enterprise alert volumes. The open problem is a triage pipeline that selects the minimal evidential context sufficient for a correct determination, with the sufficiency verified rather than assumed.
-
-**Where to start.** Investigate learned evidence selection guided by an information sufficiency criterion, with hierarchical summarisation of telemetry and caching of recurring infrastructure context. Validate that determinations made on reduced context match those made on full context. Report analyst time saved and cost per alert triaged alongside determination accuracy.
-
-
-### AGT-19: Containment Architectures and Evaluation Protocols for Highly Capable Autonomous Cyber Agents
-
-**Areas.** Artificial Superintelligence Safety, Governance
-
-**Problem.** Autonomous agents capable of discovering vulnerabilities and composing exploits are approaching a capability level at which the offence and defence balance is materially affected, and the evaluation of such capability is itself hazardous. The open problem is the design of containment architectures and evaluation protocols that permit rigorous measurement of dangerous capability without creating the capability’s uncontrolled availability, together with a defensible threshold framework for when further scaling should be paused.
-
-**Where to start.** Investigate sandboxed evaluation environments with formally verified isolation, staged capability elicitation with pre committed stopping rules, and information hazard controls over what results are published. Engage with existing frontier evaluation frameworks and propose measurable improvements. This work is primarily architectural and empirical rather than model building, and should be conducted with institutional ethics oversight.
-
-
-### AGT-20: Generalist Embodied Driving Agents with Verified Operational Design Domain Awareness
-
-**Areas.** Artificial General Intelligence, Embodied AI
-
-**Problem.** End to end foundation models for driving demonstrate broad competence but have no reliable internal notion of the boundary of their competence, so they behave confidently in conditions they have never encountered. Safe deployment requires the system to recognise that it has left its operational design domain and to hand over or achieve a minimal risk condition. The open problem is a verified competence boundary detector for a generalist driving policy, where the boundary is defined by behavioural evidence rather than by a hand written condition list.
-
-**Where to start.** Investigate learned out of domain detection over the policy’s internal representations, calibrated against demonstrated performance degradation, with the handover behaviour treated as a verified fallback controller. Evaluate on deliberately out of domain conditions withheld from training. Report detection latency relative to the time required for a safe handover.
-
-
-### AGT-21: Retrieval Augmented Maintenance Assistants Grounded in Machine Specific Configuration and History
+### AGT-16: Retrieval Augmented Maintenance Assistants Grounded in Machine Specific Configuration and History
 
 **Areas.** Retrieval Augmented Generation, Industrial Knowledge
 
@@ -251,7 +200,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Investigate retrieval keyed on a machine digital identity with configuration aware filtering and explicit applicability verification before a procedure is presented, plus refusal behaviour when applicability is uncertain. Evaluate with a corpus containing multiple revisions of similar procedures. Report the rate of presenting inapplicable procedures, which is the safety relevant metric.
 
 
-### AGT-22: Autonomous Process Engineering Agents that Propose, Simulate and Justify Manufacturing Changes
+### AGT-17: Autonomous Process Engineering Agents that Propose, Simulate and Justify Manufacturing Changes
 
 **Areas.** Artificial General Intelligence, Scientific Discovery
 
@@ -260,7 +209,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Investigate an agent architecture combining a physical simulator, an experimental design module and a cost model, with mandatory human approval gates and a record of the reasoning behind each proposal. Evaluate the quality of proposed changes against those generated by experienced engineers. Measure the fraction of proposals that survive engineering scrutiny.
 
 
-### AGT-23: Retrieval Augmented Grid Operator Support with Verified Procedural Compliance under Emergency Conditions
+### AGT-18: Retrieval Augmented Grid Operator Support with Verified Procedural Compliance under Emergency Conditions
 
 **Areas.** Retrieval Augmented Generation, Decision Support
 
@@ -269,7 +218,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Explore retrieval conditioned on structured system state with mechanical precondition checking of each candidate procedure against telemetry, and presentation that shows the evidence for applicability. Evaluate with historical emergency events and operator assessment. Report inapplicable procedure presentation rate and time to correct action.
 
 
-### AGT-24: Autonomous Grid Operation Agents with Verified Human Override and Escalation Semantics
+### AGT-19: Autonomous Grid Operation Agents with Verified Human Override and Escalation Semantics
 
 **Areas.** Artificial General Intelligence, Critical Infrastructure Autonomy
 
@@ -278,7 +227,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Investigate agent designs with awareness maintenance as a component of the objective function, formal verification of override paths, and evaluation with professional operators in a control room simulator. Measure operator situational awareness and intervention effectiveness, not only automation performance. Include analysis of automation induced skill degradation over time.
 
 
-### AGT-25: Conversational Commerce Agents with Verified Product Grounding and Regulatory Claim Compliance
+### AGT-20: Conversational Commerce Agents with Verified Product Grounding and Regulatory Claim Compliance
 
 **Areas.** Large Language Models, Retrieval Augmented Generation
 
@@ -287,7 +236,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Explore attribute level grounding with a claim classifier that identifies regulated claim types and enforces stricter evidence requirements for them, plus detection of catalogue inconsistency. Build an evaluation corpus with deliberately erroneous catalogue entries. Report unsupported claim rate stratified by claim risk category.
 
 
-### AGT-26: Autonomous Supply Chain Agents with Negotiation Capability and Auditable Commercial Accountability
+### AGT-21: Autonomous Supply Chain Agents with Negotiation Capability and Auditable Commercial Accountability
 
 **Areas.** Artificial General Intelligence, Multi Agent Systems
 
@@ -296,7 +245,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Investigate agent negotiation with cryptographically enforced mandate limits, structured records of concession reasoning, and explicit testing for emergent collusive equilibria in repeated automated negotiation. Evaluate in a multi agent market simulation with human procurement professionals as a baseline. Treat the competition law implications as a substantive section.
 
 
-### AGT-27: Token Efficient Citizen Service Agents at National Scale under Public Budget and Equity Constraints
+### AGT-22: Token Efficient Citizen Service Agents at National Scale under Public Budget and Equity Constraints
 
 **Areas.** Token Optimisation, Public Service Delivery
 
@@ -305,7 +254,7 @@ Agents that plan, use tools and stay under control.
 **Where to start.** Explore routing and compression strategies with an explicit equity constraint on service quality across language and demographic groups, and measurement of resolution quality per group. Evaluate on real service interaction distributions. Report cost per resolved interaction alongside the quality gap between best and worst served groups.
 
 
-### AGT-28: Governance Architectures and Capability Thresholds for Increasingly General Public Sector AI Systems
+### AGT-23: Governance Architectures and Capability Thresholds for Increasingly General Public Sector AI Systems
 
 **Areas.** Artificial Superintelligence Governance, Policy
 
