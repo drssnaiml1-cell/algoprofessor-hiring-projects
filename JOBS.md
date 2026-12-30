@@ -2,7 +2,7 @@
 
 # 💼 Now hiring: Hyderabad office
 
-**A CV tells us where you have worked. A solved project shows us how you think.**
+**A CV is only data. A solved project is intelligence.**
 
 AlgoProfessor AI R&D Solutions is hiring for 13 positions.
 
