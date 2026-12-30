@@ -81,6 +81,8 @@ Five roles are open. The projects listed under each role are suggestions.
 - Create evaluation suites that catch failures before users do
 - Balance accuracy, latency and cost
 
+**Mandatory certificate:** 🎓 [Claude Certified Architect – Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
+
 **Suggested projects**
 
 | # | Project |
@@ -97,6 +99,8 @@ Five roles are open. The projects listed under each role are suggestions.
 - Turn unclear business goals into a scoped architecture and delivery plan
 - Design multi-region systems that respect GDPR and India's DPDP Act
 - Integrate AI with client ERP, CRM and legacy platforms
+
+**Mandatory certificate:** 🎓 [Claude Certified Architect – Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
 
 **Suggested projects**
 
@@ -115,6 +119,8 @@ Five roles are open. The projects listed under each role are suggestions.
 - Design for low bandwidth, tight budgets and Indian languages
 - Test for bias and decide where a human must stay in charge
 
+**Mandatory certificate:** 🎓 [Claude Certified Architect – Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
+
 **Suggested projects**
 
 | # | Project |
@@ -132,6 +138,8 @@ Five roles are open. The projects listed under each role are suggestions.
 - Defend against prompt injection, data leakage and excess permissions
 - Run authorised red-team tests and automate every finding
 
+**Mandatory certificate:** 🎓 [Claude Certified Architect – Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
+
 **Suggested projects**
 
 | # | Project |
@@ -148,6 +156,8 @@ Five roles are open. The projects listed under each role are suggestions.
 - Architect joint products with technology, university and industry partners
 - Turn research prototypes into maintainable software
 - Build reference solutions that partners can deploy on their own
+
+**Mandatory certificate:** 🎓 [Claude Certified Architect – Foundations](https://www.credly.com/org/anthropic/badge/claude-certified-architect-foundations)
 
 **Suggested projects**
 
